@@ -1,6 +1,6 @@
 {
-  "generated_at_utc": "2026-12-08T18:44:53Z",
-  "as_of_utc": "2026-12-08T18:44:21Z",
+  "generated_at_utc": "2026-12-09T11:39:56Z",
+  "as_of_utc": "2026-12-09T11:39:24Z",
   "model": "experimental hybrid Elo-to-Poisson UEFA qualifier baseline",
   "calibration": {
     "version": "clubelo-poisson-v2-team-goal-environment",
@@ -15,8 +15,8 @@
     "max_goals": 10
   },
   "coverage": {
-    "fixtures": 142,
-    "predicted": 142,
+    "fixtures": 135,
+    "predicted": 135,
     "no_prediction": 0,
     "coverage": 1.0,
     "missing_teams": []
@@ -50,7 +50,7 @@
       "provider": "xgedge point-in-time UEFA Elo fallback",
       "status": "FALLBACK_ONLY",
       "fetch_error": "ConnectTimeout",
-      "url": "http://api.clubelo.com/2026-12-08",
+      "url": "http://api.clubelo.com/2026-12-09",
       "documentation": "http://clubelo.com/API",
       "attribution": "ClubElo where matched; otherwise point-in-time Elo replayed from official UEFA regulation-time results, anchored to ClubElo opponents and its lower-quartile population prior.",
       "fixture_team_coverage": {
@@ -78,867 +78,6 @@
   ],
   "predictions": [
     {
-      "fixture_id": "2049643",
-      "kickoff_utc": "2026-12-08T20:00:00Z",
-      "competition_id": "1",
-      "competition": "UEFA Champions League",
-      "season_id": "2027",
-      "round": "League Phase",
-      "stage": "TOURNAMENT",
-      "leg": null,
-      "home": "Bayern München",
-      "away": "Slavia Praha",
-      "status": "ok",
-      "ratings": {
-        "home": {
-          "club": "Bayern München",
-          "country": null,
-          "elo": 1630.8973143286341,
-          "rank": null,
-          "valid_from": null,
-          "valid_to": "2026-12-08",
-          "source": "uefa_official_results",
-          "matches": 19,
-          "team_id": "50037"
-        },
-        "away": {
-          "club": "Slavia Praha",
-          "country": null,
-          "elo": 1400.1506266921858,
-          "rank": null,
-          "valid_from": null,
-          "valid_to": "2026-12-08",
-          "source": "uefa_official_results",
-          "matches": 13,
-          "team_id": "52498"
-        },
-        "adjusted_elo_difference": 295.7466876364483,
-        "basis": "clubelo_with_point_in_time_uefa_fallback"
-      },
-      "expected_goals_90m": {
-        "home": 2.9463951679985296,
-        "away": 0.5369381653348038
-      },
-      "expected_goals_basis": {
-        "method": "official_uefa_recent_totals_bayesian_shrinkage",
-        "expected_total_goals": 3.4833333333333334,
-        "team_histories_used": [
-          {
-            "side": "home",
-            "team_id": "50037",
-            "matches": 10,
-            "shrunk_total_goals": 3.95,
-            "raw_average_total_goals": 4.6
-          },
-          {
-            "side": "away",
-            "team_id": "52498",
-            "matches": 10,
-            "shrunk_total_goals": 3.0166666666666666,
-            "raw_average_total_goals": 3.2
-          }
-        ],
-        "prior_total_goals": 2.65,
-        "prior_matches": 5,
-        "recent_match_limit": 10
-      },
-      "probabilities_90m": {
-        "home_win": 0.8556852073098777,
-        "draw": 0.10225214224884342,
-        "away_win": 0.0420626504412788
-      },
-      "uncertainty_90m": {
-        "method": "recalculate over adjusted Elo difference +/- configured band",
-        "elo_points_plus_minus": 75.0,
-        "intervals": {
-          "home_win": {
-            "low": 0.7844350711487594,
-            "high": 0.8999350264066475
-          },
-          "draw": {
-            "low": 0.07749351204751312,
-            "high": 0.13627462183028216
-          },
-          "away_win": {
-            "low": 0.022571461545839482,
-            "high": 0.07929030702095838
-          }
-        }
-      },
-      "most_likely_scores_90m": [
-        {
-          "score": "2-0",
-          "home_goals": 2,
-          "away_goals": 0,
-          "probability": 0.13331186399336697
-        },
-        {
-          "score": "3-0",
-          "home_goals": 3,
-          "away_goals": 0,
-          "probability": 0.13092981063564457
-        },
-        {
-          "score": "4-0",
-          "home_goals": 4,
-          "away_goals": 0,
-          "probability": 0.09644274035095637
-        },
-        {
-          "score": "1-0",
-          "home_goals": 1,
-          "away_goals": 0,
-          "probability": 0.09049150327240389
-        },
-        {
-          "score": "2-1",
-          "home_goals": 2,
-          "away_goals": 1,
-          "probability": 0.07158022766996135
-        }
-      ],
-      "qualification": null,
-      "disclaimer": "Experimental baseline; no demonstrated betting or CLV edge."
-    },
-    {
-      "fixture_id": "2049644",
-      "kickoff_utc": "2026-12-08T20:00:00Z",
-      "competition_id": "1",
-      "competition": "UEFA Champions League",
-      "season_id": "2027",
-      "round": "League Phase",
-      "stage": "TOURNAMENT",
-      "leg": null,
-      "home": "Barcelona",
-      "away": "Man City",
-      "status": "ok",
-      "ratings": {
-        "home": {
-          "club": "Barcelona",
-          "country": null,
-          "elo": 1607.9065037569255,
-          "rank": null,
-          "valid_from": null,
-          "valid_to": "2026-12-08",
-          "source": "uefa_official_results",
-          "matches": 17,
-          "team_id": "50080"
-        },
-        "away": {
-          "club": "Man City",
-          "country": null,
-          "elo": 1540.7478410597082,
-          "rank": null,
-          "valid_from": null,
-          "valid_to": "2026-12-08",
-          "source": "uefa_official_results",
-          "matches": 15,
-          "team_id": "52919"
-        },
-        "adjusted_elo_difference": 132.15866269721732,
-        "basis": "clubelo_with_point_in_time_uefa_fallback"
-      },
-      "expected_goals_90m": {
-        "home": 2.5102657311085133,
-        "away": 1.1730676022248203
-      },
-      "expected_goals_basis": {
-        "method": "official_uefa_recent_totals_bayesian_shrinkage",
-        "expected_total_goals": 3.6833333333333336,
-        "team_histories_used": [
-          {
-            "side": "home",
-            "team_id": "50080",
-            "matches": 10,
-            "shrunk_total_goals": 3.95,
-            "raw_average_total_goals": 4.6
-          },
-          {
-            "side": "away",
-            "team_id": "52919",
-            "matches": 10,
-            "shrunk_total_goals": 3.4166666666666665,
-            "raw_average_total_goals": 3.8
-          }
-        ],
-        "prior_total_goals": 2.65,
-        "prior_matches": 5,
-        "recent_match_limit": 10
-      },
-      "probabilities_90m": {
-        "home_win": 0.6646992506588596,
-        "draw": 0.17520743144040282,
-        "away_win": 0.16009331790073764
-      },
-      "uncertainty_90m": {
-        "method": "recalculate over adjusted Elo difference +/- configured band",
-        "elo_points_plus_minus": 75.0,
-        "intervals": {
-          "home_win": {
-            "low": 0.51500274320725,
-            "high": 0.7796379235942191
-          },
-          "draw": {
-            "low": 0.13458022639100836,
-            "high": 0.20771543091980293
-          },
-          "away_win": {
-            "low": 0.08578185001477243,
-            "high": 0.277281825872947
-          }
-        }
-      },
-      "most_likely_scores_90m": [
-        {
-          "score": "2-1",
-          "home_goals": 2,
-          "away_goals": 1,
-          "probability": 0.09291992731071068
-        },
-        {
-          "score": "2-0",
-          "home_goals": 2,
-          "away_goals": 0,
-          "probability": 0.07921105922154896
-        },
-        {
-          "score": "3-1",
-          "home_goals": 3,
-          "away_goals": 1,
-          "probability": 0.07775123642172367
-        },
-        {
-          "score": "1-1",
-          "home_goals": 1,
-          "away_goals": 1,
-          "probability": 0.07403194503211258
-        },
-        {
-          "score": "3-0",
-          "home_goals": 3,
-          "away_goals": 0,
-          "probability": 0.06628026916288711
-        }
-      ],
-      "qualification": null,
-      "disclaimer": "Experimental baseline; no demonstrated betting or CLV edge."
-    },
-    {
-      "fixture_id": "2049645",
-      "kickoff_utc": "2026-12-08T20:00:00Z",
-      "competition_id": "1",
-      "competition": "UEFA Champions League",
-      "season_id": "2027",
-      "round": "League Phase",
-      "stage": "TOURNAMENT",
-      "leg": null,
-      "home": "Roma",
-      "away": "Sporting CP",
-      "status": "ok",
-      "ratings": {
-        "home": {
-          "club": "Roma",
-          "country": null,
-          "elo": 1545.289599250614,
-          "rank": null,
-          "valid_from": null,
-          "valid_to": "2026-12-08",
-          "source": "uefa_official_results",
-          "matches": 15,
-          "team_id": "50137"
-        },
-        "away": {
-          "club": "Sporting CP",
-          "country": null,
-          "elo": 1555.0423973588502,
-          "rank": null,
-          "valid_from": null,
-          "valid_to": "2026-12-08",
-          "source": "uefa_official_results",
-          "matches": 17,
-          "team_id": "50149"
-        },
-        "adjusted_elo_difference": 55.24720189176378,
-        "basis": "clubelo_with_point_in_time_uefa_fallback"
-      },
-      "expected_goals_90m": {
-        "home": 1.7654732772005102,
-        "away": 1.2845267227994897
-      },
-      "expected_goals_basis": {
-        "method": "official_uefa_recent_totals_bayesian_shrinkage",
-        "expected_total_goals": 3.05,
-        "team_histories_used": [
-          {
-            "side": "home",
-            "team_id": "50137",
-            "matches": 10,
-            "shrunk_total_goals": 3.35,
-            "raw_average_total_goals": 3.7
-          },
-          {
-            "side": "away",
-            "team_id": "50149",
-            "matches": 10,
-            "shrunk_total_goals": 2.75,
-            "raw_average_total_goals": 2.8
-          }
-        ],
-        "prior_total_goals": 2.65,
-        "prior_matches": 5,
-        "recent_match_limit": 10
-      },
-      "probabilities_90m": {
-        "home_win": 0.4873648236741771,
-        "draw": 0.23337868613234225,
-        "away_win": 0.2792564901934804
-      },
-      "uncertainty_90m": {
-        "method": "recalculate over adjusted Elo difference +/- configured band",
-        "elo_points_plus_minus": 75.0,
-        "intervals": {
-          "home_win": {
-            "low": 0.34235122006592983,
-            "high": 0.6256226817826356
-          },
-          "draw": {
-            "low": 0.20448350140647584,
-            "high": 0.2407062188292258
-          },
-          "away_win": {
-            "low": 0.1698938168108885,
-            "high": 0.417885838311872
-          }
-        }
-      },
-      "most_likely_scores_90m": [
-        {
-          "score": "1-1",
-          "home_goals": 1,
-          "away_goals": 1,
-          "probability": 0.10740074804287626
-        },
-        {
-          "score": "2-1",
-          "home_goals": 2,
-          "away_goals": 1,
-          "probability": 0.09480657531052152
-        },
-        {
-          "score": "1-0",
-          "home_goals": 1,
-          "away_goals": 0,
-          "probability": 0.08361114341693704
-        },
-        {
-          "score": "2-0",
-          "home_goals": 2,
-          "away_goals": 0,
-          "probability": 0.07380661968939085
-        },
-        {
-          "score": "1-2",
-          "home_goals": 1,
-          "away_goals": 2,
-          "probability": 0.06897956545486476
-        }
-      ],
-      "qualification": null,
-      "disclaimer": "Experimental baseline; no demonstrated betting or CLV edge."
-    },
-    {
-      "fixture_id": "2049646",
-      "kickoff_utc": "2026-12-08T20:00:00Z",
-      "competition_id": "1",
-      "competition": "UEFA Champions League",
-      "season_id": "2027",
-      "round": "League Phase",
-      "stage": "TOURNAMENT",
-      "leg": null,
-      "home": "Aston Villa",
-      "away": "Paris",
-      "status": "ok",
-      "ratings": {
-        "home": {
-          "club": "Aston Villa",
-          "country": null,
-          "elo": 1628.7257052534587,
-          "rank": null,
-          "valid_from": null,
-          "valid_to": "2026-12-08",
-          "source": "uefa_official_results",
-          "matches": 20,
-          "team_id": "52683"
-        },
-        "away": {
-          "club": "Paris",
-          "country": null,
-          "elo": 1658.750682055604,
-          "rank": null,
-          "valid_from": null,
-          "valid_to": "2026-12-08",
-          "source": "uefa_official_results",
-          "matches": 22,
-          "team_id": "52747"
-        },
-        "adjusted_elo_difference": 34.975023197854625,
-        "basis": "clubelo_with_point_in_time_uefa_fallback"
-      },
-      "expected_goals_90m": {
-        "home": 1.9714201787220405,
-        "away": 1.611913154611293
-      },
-      "expected_goals_basis": {
-        "method": "official_uefa_recent_totals_bayesian_shrinkage",
-        "expected_total_goals": 3.5833333333333335,
-        "team_histories_used": [
-          {
-            "side": "home",
-            "team_id": "52683",
-            "matches": 10,
-            "shrunk_total_goals": 3.216666666666667,
-            "raw_average_total_goals": 3.5
-          },
-          {
-            "side": "away",
-            "team_id": "52747",
-            "matches": 10,
-            "shrunk_total_goals": 3.95,
-            "raw_average_total_goals": 4.6
-          }
-        ],
-        "prior_total_goals": 2.65,
-        "prior_matches": 5,
-        "recent_match_limit": 10
-      },
-      "probabilities_90m": {
-        "home_win": 0.46432851633262434,
-        "draw": 0.2165789390030612,
-        "away_win": 0.3190925446643146
-      },
-      "uncertainty_90m": {
-        "method": "recalculate over adjusted Elo difference +/- configured band",
-        "elo_points_plus_minus": 75.0,
-        "intervals": {
-          "home_win": {
-            "low": 0.30931527412707804,
-            "high": 0.6185861504188602
-          },
-          "draw": {
-            "low": 0.1902533728617315,
-            "high": 0.2198945743126449
-          },
-          "away_win": {
-            "low": 0.19116047671940808,
-            "high": 0.4751212272075727
-          }
-        }
-      },
-      "most_likely_scores_90m": [
-        {
-          "score": "1-1",
-          "home_goals": 1,
-          "away_goals": 1,
-          "probability": 0.08828818356723522
-        },
-        {
-          "score": "2-1",
-          "home_goals": 2,
-          "away_goals": 1,
-          "probability": 0.08702655331358156
-        },
-        {
-          "score": "1-2",
-          "home_goals": 1,
-          "away_goals": 2,
-          "probability": 0.07115644224438153
-        },
-        {
-          "score": "2-2",
-          "home_goals": 2,
-          "away_goals": 2,
-          "probability": 0.07013962304332157
-        },
-        {
-          "score": "3-1",
-          "home_goals": 3,
-          "away_goals": 1,
-          "probability": 0.05718863442900806
-        }
-      ],
-      "qualification": null,
-      "disclaimer": "Experimental baseline; no demonstrated betting or CLV edge."
-    },
-    {
-      "fixture_id": "2049647",
-      "kickoff_utc": "2026-12-08T20:00:00Z",
-      "competition_id": "1",
-      "competition": "UEFA Champions League",
-      "season_id": "2027",
-      "round": "League Phase",
-      "stage": "TOURNAMENT",
-      "leg": null,
-      "home": "Man Utd",
-      "away": "Leipzig",
-      "status": "ok",
-      "ratings": {
-        "home": {
-          "club": "Man Utd",
-          "country": null,
-          "elo": 1506.6135272466217,
-          "rank": null,
-          "valid_from": null,
-          "valid_to": "2026-12-08",
-          "source": "uefa_official_results",
-          "matches": 5,
-          "team_id": "52682"
-        },
-        "away": {
-          "club": "Leipzig",
-          "country": null,
-          "elo": 1484.2878609028369,
-          "rank": null,
-          "valid_from": null,
-          "valid_to": "2026-12-08",
-          "source": "uefa_official_results",
-          "matches": 5,
-          "team_id": "2603790"
-        },
-        "adjusted_elo_difference": 87.32566634378486,
-        "basis": "clubelo_with_point_in_time_uefa_fallback"
-      },
-      "expected_goals_90m": {
-        "home": 2.0717761283272775,
-        "away": 1.2532238716727226
-      },
-      "expected_goals_basis": {
-        "method": "official_uefa_recent_totals_bayesian_shrinkage",
-        "expected_total_goals": 3.325,
-        "team_histories_used": [
-          {
-            "side": "home",
-            "team_id": "52682",
-            "matches": 5,
-            "shrunk_total_goals": 3.325,
-            "raw_average_total_goals": 4.0
-          },
-          {
-            "side": "away",
-            "team_id": "2603790",
-            "matches": 5,
-            "shrunk_total_goals": 3.325,
-            "raw_average_total_goals": 4.0
-          }
-        ],
-        "prior_total_goals": 2.65,
-        "prior_matches": 5,
-        "recent_match_limit": 10
-      },
-      "probabilities_90m": {
-        "home_win": 0.5624013250554307,
-        "draw": 0.2106443191637518,
-        "away_win": 0.22695435578081738
-      },
-      "uncertainty_90m": {
-        "method": "recalculate over adjusted Elo difference +/- configured band",
-        "elo_points_plus_minus": 75.0,
-        "intervals": {
-          "home_win": {
-            "low": 0.4103029129164576,
-            "high": 0.6949346392313918
-          },
-          "draw": {
-            "low": 0.17450649829489015,
-            "high": 0.22887781773421376
-          },
-          "away_win": {
-            "low": 0.13055886247371806,
-            "high": 0.3608192693493286
-          }
-        }
-      },
-      "most_likely_scores_90m": [
-        {
-          "score": "2-1",
-          "home_goals": 2,
-          "away_goals": 1,
-          "probability": 0.09675205224525002
-        },
-        {
-          "score": "1-1",
-          "home_goals": 1,
-          "away_goals": 1,
-          "probability": 0.09340010334356563
-        },
-        {
-          "score": "2-0",
-          "home_goals": 2,
-          "away_goals": 0,
-          "probability": 0.07720252895926058
-        },
-        {
-          "score": "1-0",
-          "home_goals": 1,
-          "away_goals": 0,
-          "probability": 0.0745278680487479
-        },
-        {
-          "score": "3-1",
-          "home_goals": 3,
-          "away_goals": 1,
-          "probability": 0.06681619740279417
-        }
-      ],
-      "qualification": null,
-      "disclaimer": "Experimental baseline; no demonstrated betting or CLV edge."
-    },
-    {
-      "fixture_id": "2049648",
-      "kickoff_utc": "2026-12-08T20:00:00Z",
-      "competition_id": "1",
-      "competition": "UEFA Champions League",
-      "season_id": "2027",
-      "round": "League Phase",
-      "stage": "TOURNAMENT",
-      "leg": null,
-      "home": "Napoli",
-      "away": "Club Brugge",
-      "status": "ok",
-      "ratings": {
-        "home": {
-          "club": "Napoli",
-          "country": null,
-          "elo": 1454.4809485730304,
-          "rank": null,
-          "valid_from": null,
-          "valid_to": "2026-12-08",
-          "source": "uefa_official_results",
-          "matches": 13,
-          "team_id": "50136"
-        },
-        "away": {
-          "club": "Club Brugge",
-          "country": null,
-          "elo": 1523.7991711887862,
-          "rank": null,
-          "valid_from": null,
-          "valid_to": "2026-12-08",
-          "source": "uefa_official_results",
-          "matches": 19,
-          "team_id": "50043"
-        },
-        "adjusted_elo_difference": -4.318222615755758,
-        "basis": "clubelo_with_point_in_time_uefa_fallback"
-      },
-      "expected_goals_90m": {
-        "home": 1.6706422885176149,
-        "away": 1.7126910448157184
-      },
-      "expected_goals_basis": {
-        "method": "official_uefa_recent_totals_bayesian_shrinkage",
-        "expected_total_goals": 3.3833333333333333,
-        "team_histories_used": [
-          {
-            "side": "home",
-            "team_id": "50136",
-            "matches": 10,
-            "shrunk_total_goals": 3.0166666666666666,
-            "raw_average_total_goals": 3.2
-          },
-          {
-            "side": "away",
-            "team_id": "50043",
-            "matches": 10,
-            "shrunk_total_goals": 3.75,
-            "raw_average_total_goals": 4.3
-          }
-        ],
-        "prior_total_goals": 2.65,
-        "prior_matches": 5,
-        "recent_match_limit": 10
-      },
-      "probabilities_90m": {
-        "home_win": 0.3777394883747632,
-        "draw": 0.22700531677557464,
-        "away_win": 0.39525519484966215
-      },
-      "uncertainty_90m": {
-        "method": "recalculate over adjusted Elo difference +/- configured band",
-        "elo_points_plus_minus": 75.0,
-        "intervals": {
-          "home_win": {
-            "low": 0.23943028624528193,
-            "high": 0.5318958086870367
-          },
-          "draw": {
-            "low": 0.21132112400882605,
-            "high": 0.22702794805711066
-          },
-          "away_win": {
-            "low": 0.25369641212675986,
-            "high": 0.549248589745892
-          }
-        }
-      },
-      "most_likely_scores_90m": [
-        {
-          "score": "1-1",
-          "home_goals": 1,
-          "away_goals": 1,
-          "probability": 0.09709592902786603
-        },
-        {
-          "score": "1-2",
-          "home_goals": 1,
-          "away_goals": 2,
-          "probability": 0.08314766406704437
-        },
-        {
-          "score": "2-1",
-          "home_goals": 2,
-          "away_goals": 1,
-          "probability": 0.08110628253842901
-        },
-        {
-          "score": "2-2",
-          "home_goals": 2,
-          "away_goals": 2,
-          "probability": 0.06945500189093043
-        },
-        {
-          "score": "0-1",
-          "home_goals": 0,
-          "away_goals": 1,
-          "probability": 0.058118922102720544
-        }
-      ],
-      "qualification": null,
-      "disclaimer": "Experimental baseline; no demonstrated betting or CLV edge."
-    },
-    {
-      "fixture_id": "2049650",
-      "kickoff_utc": "2026-12-08T20:00:00Z",
-      "competition_id": "1",
-      "competition": "UEFA Champions League",
-      "season_id": "2027",
-      "round": "League Phase",
-      "stage": "TOURNAMENT",
-      "leg": null,
-      "home": "AEK Athens",
-      "away": "Galatasaray",
-      "status": "ok",
-      "ratings": {
-        "home": {
-          "club": "AEK Athens",
-          "country": null,
-          "elo": 1526.9113212283828,
-          "rank": null,
-          "valid_from": null,
-          "valid_to": "2026-12-08",
-          "source": "uefa_official_results",
-          "matches": 23,
-          "team_id": "50129"
-        },
-        "away": {
-          "club": "Galatasaray",
-          "country": null,
-          "elo": 1505.2555123312795,
-          "rank": null,
-          "valid_from": null,
-          "valid_to": "2026-12-08",
-          "source": "uefa_official_results",
-          "matches": 17,
-          "team_id": "50067"
-        },
-        "adjusted_elo_difference": 86.65580889710327,
-        "basis": "clubelo_with_point_in_time_uefa_fallback"
-      },
-      "expected_goals_90m": {
-        "home": 1.897662899326438,
-        "away": 1.1523371006735619
-      },
-      "expected_goals_basis": {
-        "method": "official_uefa_recent_totals_bayesian_shrinkage",
-        "expected_total_goals": 3.05,
-        "team_histories_used": [
-          {
-            "side": "home",
-            "team_id": "50129",
-            "matches": 10,
-            "shrunk_total_goals": 2.8833333333333333,
-            "raw_average_total_goals": 3.0
-          },
-          {
-            "side": "away",
-            "team_id": "50067",
-            "matches": 10,
-            "shrunk_total_goals": 3.216666666666667,
-            "raw_average_total_goals": 3.5
-          }
-        ],
-        "prior_total_goals": 2.65,
-        "prior_matches": 5,
-        "recent_match_limit": 10
-      },
-      "probabilities_90m": {
-        "home_win": 0.5475848477952943,
-        "draw": 0.22334912718576233,
-        "away_win": 0.22906602501894333
-      },
-      "uncertainty_90m": {
-        "method": "recalculate over adjusted Elo difference +/- configured band",
-        "elo_points_plus_minus": 75.0,
-        "intervals": {
-          "home_win": {
-            "low": 0.4021237547044608,
-            "high": 0.6760637523348247
-          },
-          "draw": {
-            "low": 0.18883160851768127,
-            "high": 0.24038916254145667
-          },
-          "away_win": {
-            "low": 0.135104639147494,
-            "high": 0.3574870827540825
-          }
-        }
-      },
-      "most_likely_scores_90m": [
-        {
-          "score": "1-1",
-          "home_goals": 1,
-          "away_goals": 1,
-          "probability": 0.10356253697001101
-        },
-        {
-          "score": "2-1",
-          "home_goals": 2,
-          "away_goals": 1,
-          "probability": 0.09826339208405628
-        },
-        {
-          "score": "1-0",
-          "home_goals": 1,
-          "away_goals": 0,
-          "probability": 0.08987173710668243
-        },
-        {
-          "score": "2-0",
-          "home_goals": 2,
-          "away_goals": 0,
-          "probability": 0.08527313060268522
-        },
-        {
-          "score": "3-1",
-          "home_goals": 3,
-          "away_goals": 1,
-          "probability": 0.06215693117329361
-        }
-      ],
-      "qualification": null,
-      "disclaimer": "Experimental baseline; no demonstrated betting or CLV edge."
-    },
-    {
       "fixture_id": "2049655",
       "kickoff_utc": "2026-12-09T17:45:00Z",
       "competition_id": "1",
@@ -957,7 +96,7 @@
           "elo": 1563.4766253779626,
           "rank": null,
           "valid_from": null,
-          "valid_to": "2026-12-08",
+          "valid_to": "2026-12-09",
           "source": "uefa_official_results",
           "matches": 17,
           "team_id": "52265"
@@ -968,7 +107,7 @@
           "elo": 1553.400948199154,
           "rank": null,
           "valid_from": null,
-          "valid_to": "2026-12-08",
+          "valid_to": "2026-12-09",
           "source": "uefa_official_results",
           "matches": 5,
           "team_id": "79946"
@@ -1080,7 +219,7 @@
           "elo": 1441.4374491949004,
           "rank": null,
           "valid_from": null,
-          "valid_to": "2026-12-08",
+          "valid_to": "2026-12-09",
           "source": "uefa_official_results",
           "matches": 23,
           "team_id": "52797"
@@ -1091,7 +230,7 @@
           "elo": 1538.7892389295666,
           "rank": null,
           "valid_from": null,
-          "valid_to": "2026-12-08",
+          "valid_to": "2026-12-09",
           "source": "uefa_official_results",
           "matches": 25,
           "team_id": "52707"
@@ -1203,7 +342,7 @@
           "elo": 1578.0776265590885,
           "rank": null,
           "valid_from": null,
-          "valid_to": "2026-12-08",
+          "valid_to": "2026-12-09",
           "source": "uefa_official_results",
           "matches": 17,
           "team_id": "7889"
@@ -1214,7 +353,7 @@
           "elo": 1530.6729035544436,
           "rank": null,
           "valid_from": null,
-          "valid_to": "2026-12-08",
+          "valid_to": "2026-12-09",
           "source": "uefa_official_results",
           "matches": 17,
           "team_id": "50064"
@@ -1326,7 +465,7 @@
           "elo": 1645.5304193216348,
           "rank": null,
           "valid_from": null,
-          "valid_to": "2026-12-08",
+          "valid_to": "2026-12-09",
           "source": "uefa_official_results",
           "matches": 20,
           "team_id": "52280"
@@ -1337,7 +476,7 @@
           "elo": 1609.0357695175219,
           "rank": null,
           "valid_from": null,
-          "valid_to": "2026-12-08",
+          "valid_to": "2026-12-09",
           "source": "uefa_official_results",
           "matches": 19,
           "team_id": "50051"
@@ -1449,7 +588,7 @@
           "elo": 1523.804172584103,
           "rank": null,
           "valid_from": null,
-          "valid_to": "2026-12-08",
+          "valid_to": "2026-12-09",
           "source": "uefa_official_results",
           "matches": 15,
           "team_id": "52758"
@@ -1460,7 +599,7 @@
           "elo": 1533.581427733337,
           "rank": null,
           "valid_from": null,
-          "valid_to": "2026-12-08",
+          "valid_to": "2026-12-09",
           "source": "uefa_official_results",
           "matches": 15,
           "team_id": "50138"
@@ -1572,7 +711,7 @@
           "elo": 1472.788148727517,
           "rank": null,
           "valid_from": null,
-          "valid_to": "2026-12-08",
+          "valid_to": "2026-12-09",
           "source": "uefa_official_results",
           "matches": 13,
           "team_id": "50062"
@@ -1583,7 +722,7 @@
           "elo": 1541.8512780694628,
           "rank": null,
           "valid_from": null,
-          "valid_to": "2026-12-08",
+          "valid_to": "2026-12-09",
           "source": "uefa_official_results",
           "matches": 21,
           "team_id": "50124"
@@ -1695,7 +834,7 @@
           "elo": 1514.7263397103736,
           "rank": null,
           "valid_from": null,
-          "valid_to": "2026-12-08",
+          "valid_to": "2026-12-09",
           "source": "uefa_official_results",
           "matches": 17,
           "team_id": "50107"
@@ -1706,7 +845,7 @@
           "elo": 1474.3454533447118,
           "rank": null,
           "valid_from": null,
-          "valid_to": "2026-12-08",
+          "valid_to": "2026-12-09",
           "source": "uefa_official_results",
           "matches": 17,
           "team_id": "75797"
@@ -1818,7 +957,7 @@
           "elo": 1498.5045990591207,
           "rank": null,
           "valid_from": null,
-          "valid_to": "2026-12-08",
+          "valid_to": "2026-12-09",
           "source": "uefa_official_results",
           "matches": 7,
           "team_id": "63405"
@@ -1829,7 +968,7 @@
           "elo": 1552.450567738548,
           "rank": null,
           "valid_from": null,
-          "valid_to": "2026-12-08",
+          "valid_to": "2026-12-09",
           "source": "uefa_official_results",
           "matches": 25,
           "team_id": "52692"
@@ -1941,7 +1080,7 @@
           "elo": 1443.7550274341081,
           "rank": null,
           "valid_from": null,
-          "valid_to": "2026-12-08",
+          "valid_to": "2026-12-09",
           "source": "uefa_official_results",
           "matches": 5,
           "team_id": "52277"
@@ -1952,7 +1091,7 @@
           "elo": 1537.5973445574546,
           "rank": null,
           "valid_from": null,
-          "valid_to": "2026-12-08",
+          "valid_to": "2026-12-09",
           "source": "uefa_official_results",
           "matches": 23,
           "team_id": "59333"
@@ -2064,7 +1203,7 @@
           "elo": 1421.039857569954,
           "rank": null,
           "valid_from": null,
-          "valid_to": "2026-12-08",
+          "valid_to": "2026-12-09",
           "source": "uefa_official_results",
           "matches": 28,
           "team_id": "79970"
@@ -2075,7 +1214,7 @@
           "elo": 1530.4504282322978,
           "rank": null,
           "valid_from": null,
-          "valid_to": "2026-12-08",
+          "valid_to": "2026-12-09",
           "source": "uefa_official_results",
           "matches": 24,
           "team_id": "2606501"
@@ -2187,7 +1326,7 @@
           "elo": 1592.2985601567532,
           "rank": null,
           "valid_from": null,
-          "valid_to": "2026-12-08",
+          "valid_to": "2026-12-09",
           "source": "uefa_official_results",
           "matches": 23,
           "team_id": "52327"
@@ -2198,7 +1337,7 @@
           "elo": 1446.5249886845368,
           "rank": null,
           "valid_from": null,
-          "valid_to": "2026-12-08",
+          "valid_to": "2026-12-09",
           "source": "uefa_official_results",
           "matches": 19,
           "team_id": "50111"
@@ -2310,7 +1449,7 @@
           "elo": 1470.4640803479235,
           "rank": null,
           "valid_from": null,
-          "valid_to": "2026-12-08",
+          "valid_to": "2026-12-09",
           "source": "uefa_official_results",
           "matches": 13,
           "team_id": "52748"
@@ -2321,7 +1460,7 @@
           "elo": 1494.27509633934,
           "rank": null,
           "valid_from": null,
-          "valid_to": "2026-12-08",
+          "valid_to": "2026-12-09",
           "source": "uefa_official_results",
           "matches": 19,
           "team_id": "53043"
@@ -2433,7 +1572,7 @@
           "elo": 1498.7476613824213,
           "rank": null,
           "valid_from": null,
-          "valid_to": "2026-12-08",
+          "valid_to": "2026-12-09",
           "source": "uefa_official_results",
           "matches": 5,
           "team_id": "55031"
@@ -2444,7 +1583,7 @@
           "elo": 1500.816772583237,
           "rank": null,
           "valid_from": null,
-          "valid_to": "2026-12-08",
+          "valid_to": "2026-12-09",
           "source": "uefa_official_results",
           "matches": 21,
           "team_id": "50164"
@@ -2556,7 +1695,7 @@
           "elo": 1581.8362041495825,
           "rank": null,
           "valid_from": null,
-          "valid_to": "2026-12-08",
+          "valid_to": "2026-12-09",
           "source": "uefa_official_results",
           "matches": 17,
           "team_id": "50074"
@@ -2567,7 +1706,7 @@
           "elo": 1512.6834460889615,
           "rank": null,
           "valid_from": null,
-          "valid_to": "2026-12-08",
+          "valid_to": "2026-12-09",
           "source": "uefa_official_results",
           "matches": 5,
           "team_id": "2600431"
@@ -2679,7 +1818,7 @@
           "elo": 1518.139299047512,
           "rank": null,
           "valid_from": null,
-          "valid_to": "2026-12-08",
+          "valid_to": "2026-12-09",
           "source": "uefa_official_results",
           "matches": 29,
           "team_id": "59030"
@@ -2690,7 +1829,7 @@
           "elo": 1498.3644558659767,
           "rank": null,
           "valid_from": null,
-          "valid_to": "2026-12-08",
+          "valid_to": "2026-12-09",
           "source": "uefa_official_results",
           "matches": 17,
           "team_id": "2610"
@@ -2802,7 +1941,7 @@
           "elo": 1537.398601945686,
           "rank": null,
           "valid_from": null,
-          "valid_to": "2026-12-08",
+          "valid_to": "2026-12-09",
           "source": "uefa_official_results",
           "matches": 23,
           "team_id": "2600277"
@@ -2813,7 +1952,7 @@
           "elo": 1588.5035317040602,
           "rank": null,
           "valid_from": null,
-          "valid_to": "2026-12-08",
+          "valid_to": "2026-12-09",
           "source": "uefa_official_results",
           "matches": 22,
           "team_id": "52916"
@@ -2925,7 +2064,7 @@
           "elo": 1514.0159518932267,
           "rank": null,
           "valid_from": null,
-          "valid_to": "2026-12-08",
+          "valid_to": "2026-12-09",
           "source": "uefa_official_results",
           "matches": 25,
           "team_id": "50077"
@@ -2936,7 +2075,7 @@
           "elo": 1482.9396372364806,
           "rank": null,
           "valid_from": null,
-          "valid_to": "2026-12-08",
+          "valid_to": "2026-12-09",
           "source": "uefa_official_results",
           "matches": 19,
           "team_id": "50050"
@@ -3048,7 +2187,7 @@
           "elo": 1475.7836730125505,
           "rank": null,
           "valid_from": null,
-          "valid_to": "2026-12-08",
+          "valid_to": "2026-12-09",
           "source": "uefa_official_results",
           "matches": 15,
           "team_id": "59340"
@@ -3059,7 +2198,7 @@
           "elo": 1574.9753857486105,
           "rank": null,
           "valid_from": null,
-          "valid_to": "2026-12-08",
+          "valid_to": "2026-12-09",
           "source": "uefa_official_results",
           "matches": 15,
           "team_id": "50139"
@@ -3171,7 +2310,7 @@
           "elo": 1432.8277021716324,
           "rank": null,
           "valid_from": null,
-          "valid_to": "2026-12-08",
+          "valid_to": "2026-12-09",
           "source": "uefa_official_results",
           "matches": 17,
           "team_id": "2610304"
@@ -3182,7 +2321,7 @@
           "elo": 1502.2513880482472,
           "rank": null,
           "valid_from": null,
-          "valid_to": "2026-12-08",
+          "valid_to": "2026-12-09",
           "source": "uefa_official_results",
           "matches": 9,
           "team_id": "52330"
@@ -3294,7 +2433,7 @@
           "elo": 1591.4445073450695,
           "rank": null,
           "valid_from": null,
-          "valid_to": "2026-12-08",
+          "valid_to": "2026-12-09",
           "source": "uefa_official_results",
           "matches": 21,
           "team_id": "59880"
@@ -3305,7 +2444,7 @@
           "elo": 1539.634042040248,
           "rank": null,
           "valid_from": null,
-          "valid_to": "2026-12-08",
+          "valid_to": "2026-12-09",
           "source": "uefa_official_results",
           "matches": 28,
           "team_id": "50084"
@@ -3417,7 +2556,7 @@
           "elo": 1565.6718534630318,
           "rank": null,
           "valid_from": null,
-          "valid_to": "2026-12-08",
+          "valid_to": "2026-12-09",
           "source": "uefa_official_results",
           "matches": 24,
           "team_id": "52709"
@@ -3428,7 +2567,7 @@
           "elo": 1559.4195951460872,
           "rank": null,
           "valid_from": null,
-          "valid_to": "2026-12-08",
+          "valid_to": "2026-12-09",
           "source": "uefa_official_results",
           "matches": 14,
           "team_id": "8538"
@@ -3540,7 +2679,7 @@
           "elo": 1467.0668608232606,
           "rank": null,
           "valid_from": null,
-          "valid_to": "2026-12-08",
+          "valid_to": "2026-12-09",
           "source": "uefa_official_results",
           "matches": 6,
           "team_id": "87960"
@@ -3551,7 +2690,7 @@
           "elo": 1481.4983582518853,
           "rank": null,
           "valid_from": null,
-          "valid_to": "2026-12-08",
+          "valid_to": "2026-12-09",
           "source": "uefa_official_results",
           "matches": 14,
           "team_id": "63401"
@@ -3663,7 +2802,7 @@
           "elo": 1427.4162680488264,
           "rank": null,
           "valid_from": null,
-          "valid_to": "2026-12-08",
+          "valid_to": "2026-12-09",
           "source": "uefa_official_results",
           "matches": 28,
           "team_id": "52350"
@@ -3674,7 +2813,7 @@
           "elo": 1455.963233158412,
           "rank": null,
           "valid_from": null,
-          "valid_to": "2026-12-08",
+          "valid_to": "2026-12-09",
           "source": "uefa_official_results",
           "matches": 12,
           "team_id": "2608297"
@@ -3786,7 +2925,7 @@
           "elo": 1423.4369723424213,
           "rank": null,
           "valid_from": null,
-          "valid_to": "2026-12-08",
+          "valid_to": "2026-12-09",
           "source": "uefa_official_results",
           "matches": 26,
           "team_id": "2605572"
@@ -3797,7 +2936,7 @@
           "elo": 1582.0784854585595,
           "rank": null,
           "valid_from": null,
-          "valid_to": "2026-12-08",
+          "valid_to": "2026-12-09",
           "source": "uefa_official_results",
           "matches": 26,
           "team_id": "75795"
@@ -3909,7 +3048,7 @@
           "elo": 1507.1992200565517,
           "rank": null,
           "valid_from": null,
-          "valid_to": "2026-12-08",
+          "valid_to": "2026-12-09",
           "source": "uefa_official_results",
           "matches": 26,
           "team_id": "52770"
@@ -3920,7 +3059,7 @@
           "elo": 1617.8017087812905,
           "rank": null,
           "valid_from": null,
-          "valid_to": "2026-12-08",
+          "valid_to": "2026-12-09",
           "source": "uefa_official_results",
           "matches": 30,
           "team_id": "52336"
@@ -4032,7 +3171,7 @@
           "elo": 1505.420661627726,
           "rank": null,
           "valid_from": null,
-          "valid_to": "2026-12-08",
+          "valid_to": "2026-12-09",
           "source": "uefa_official_results",
           "matches": 6,
           "team_id": "52731"
@@ -4043,7 +3182,7 @@
           "elo": 1529.064333540253,
           "rank": null,
           "valid_from": null,
-          "valid_to": "2026-12-08",
+          "valid_to": "2026-12-09",
           "source": "uefa_official_results",
           "matches": 10,
           "team_id": "62169"
@@ -4155,7 +3294,7 @@
           "elo": 1499.640707508634,
           "rank": null,
           "valid_from": null,
-          "valid_to": "2026-12-08",
+          "valid_to": "2026-12-09",
           "source": "uefa_official_results",
           "matches": 18,
           "team_id": "2607924"
@@ -4166,7 +3305,7 @@
           "elo": 1500.2319954191107,
           "rank": null,
           "valid_from": null,
-          "valid_to": "2026-12-08",
+          "valid_to": "2026-12-09",
           "source": "uefa_official_results",
           "matches": 18,
           "team_id": "52816"
@@ -4278,7 +3417,7 @@
           "elo": 1443.4690460084355,
           "rank": null,
           "valid_from": null,
-          "valid_to": "2026-12-08",
+          "valid_to": "2026-12-09",
           "source": "uefa_official_results",
           "matches": 16,
           "team_id": "2605905"
@@ -4289,7 +3428,7 @@
           "elo": 1543.4932545031152,
           "rank": null,
           "valid_from": null,
-          "valid_to": "2026-12-08",
+          "valid_to": "2026-12-09",
           "source": "uefa_official_results",
           "matches": 26,
           "team_id": "50069"
@@ -4401,7 +3540,7 @@
           "elo": 1564.7709464981126,
           "rank": null,
           "valid_from": null,
-          "valid_to": "2026-12-08",
+          "valid_to": "2026-12-09",
           "source": "uefa_official_results",
           "matches": 17,
           "team_id": "50109"
@@ -4412,7 +3551,7 @@
           "elo": 1558.8421321212859,
           "rank": null,
           "valid_from": null,
-          "valid_to": "2026-12-08",
+          "valid_to": "2026-12-09",
           "source": "uefa_official_results",
           "matches": 17,
           "team_id": "50157"
@@ -4524,7 +3663,7 @@
           "elo": 1581.228782196862,
           "rank": null,
           "valid_from": null,
-          "valid_to": "2026-12-08",
+          "valid_to": "2026-12-09",
           "source": "uefa_official_results",
           "matches": 25,
           "team_id": "50147"
@@ -4535,7 +3674,7 @@
           "elo": 1516.8462839383837,
           "rank": null,
           "valid_from": null,
-          "valid_to": "2026-12-08",
+          "valid_to": "2026-12-09",
           "source": "uefa_official_results",
           "matches": 7,
           "team_id": "52953"
@@ -4647,7 +3786,7 @@
           "elo": 1502.6382409544767,
           "rank": null,
           "valid_from": null,
-          "valid_to": "2026-12-08",
+          "valid_to": "2026-12-09",
           "source": "uefa_official_results",
           "matches": 5,
           "team_id": "50058"
@@ -4658,7 +3797,7 @@
           "elo": 1506.1832468360362,
           "rank": null,
           "valid_from": null,
-          "valid_to": "2026-12-08",
+          "valid_to": "2026-12-09",
           "source": "uefa_official_results",
           "matches": 5,
           "team_id": "53360"
@@ -4770,7 +3909,7 @@
           "elo": 1547.340578604626,
           "rank": null,
           "valid_from": null,
-          "valid_to": "2026-12-08",
+          "valid_to": "2026-12-09",
           "source": "uefa_official_results",
           "matches": 19,
           "team_id": "5312"
@@ -4781,7 +3920,7 @@
           "elo": 1518.2119564451643,
           "rank": null,
           "valid_from": null,
-          "valid_to": "2026-12-08",
+          "valid_to": "2026-12-09",
           "source": "uefa_official_results",
           "matches": 15,
           "team_id": "64125"
@@ -4893,7 +4032,7 @@
           "elo": 1511.2591990529986,
           "rank": null,
           "valid_from": null,
-          "valid_to": "2026-12-08",
+          "valid_to": "2026-12-09",
           "source": "uefa_official_results",
           "matches": 5,
           "team_id": "50123"
@@ -4904,7 +4043,7 @@
           "elo": 1485.3809657416111,
           "rank": null,
           "valid_from": null,
-          "valid_to": "2026-12-08",
+          "valid_to": "2026-12-09",
           "source": "uefa_official_results",
           "matches": 5,
           "team_id": "2603107"
@@ -5016,7 +4155,7 @@
           "elo": 1493.1704405072692,
           "rank": null,
           "valid_from": null,
-          "valid_to": "2026-12-08",
+          "valid_to": "2026-12-09",
           "source": "uefa_official_results",
           "matches": 21,
           "team_id": "50030"
@@ -5027,7 +4166,7 @@
           "elo": 1506.8093796438254,
           "rank": null,
           "valid_from": null,
-          "valid_to": "2026-12-08",
+          "valid_to": "2026-12-09",
           "source": "uefa_official_results",
           "matches": 21,
           "team_id": "50033"
@@ -5139,7 +4278,7 @@
           "elo": 1528.8631686706376,
           "rank": null,
           "valid_from": null,
-          "valid_to": "2026-12-08",
+          "valid_to": "2026-12-09",
           "source": "uefa_official_results",
           "matches": 27,
           "team_id": "64227"
@@ -5150,7 +4289,7 @@
           "elo": 1626.7064300646177,
           "rank": null,
           "valid_from": null,
-          "valid_to": "2026-12-08",
+          "valid_to": "2026-12-09",
           "source": "uefa_official_results",
           "matches": 31,
           "team_id": "52298"
@@ -5262,7 +4401,7 @@
           "elo": 1564.6659822700494,
           "rank": null,
           "valid_from": null,
-          "valid_to": "2026-12-08",
+          "valid_to": "2026-12-09",
           "source": "uefa_official_results",
           "matches": 5,
           "team_id": "2601124"
@@ -5273,7 +4412,7 @@
           "elo": 1528.832589356557,
           "rank": null,
           "valid_from": null,
-          "valid_to": "2026-12-08",
+          "valid_to": "2026-12-09",
           "source": "uefa_official_results",
           "matches": 21,
           "team_id": "64388"
@@ -5385,7 +4524,7 @@
           "elo": 1522.9495983768265,
           "rank": null,
           "valid_from": null,
-          "valid_to": "2026-12-08",
+          "valid_to": "2026-12-09",
           "source": "uefa_official_results",
           "matches": 21,
           "team_id": "50044"
@@ -5396,7 +4535,7 @@
           "elo": 1458.0158106131046,
           "rank": null,
           "valid_from": null,
-          "valid_to": "2026-12-08",
+          "valid_to": "2026-12-09",
           "source": "uefa_official_results",
           "matches": 7,
           "team_id": "52314"
@@ -5508,7 +4647,7 @@
           "elo": 1561.5024813848718,
           "rank": null,
           "valid_from": null,
-          "valid_to": "2026-12-08",
+          "valid_to": "2026-12-09",
           "source": "uefa_official_results",
           "matches": 6,
           "team_id": "2601105"
@@ -5519,7 +4658,7 @@
           "elo": 1559.041419079737,
           "rank": null,
           "valid_from": null,
-          "valid_to": "2026-12-08",
+          "valid_to": "2026-12-09",
           "source": "uefa_official_results",
           "matches": 16,
           "team_id": "50023"
@@ -5631,7 +4770,7 @@
           "elo": 1538.0819887966682,
           "rank": null,
           "valid_from": null,
-          "valid_to": "2026-12-08",
+          "valid_to": "2026-12-09",
           "source": "uefa_official_results",
           "matches": 6,
           "team_id": "52883"
@@ -5642,7 +4781,7 @@
           "elo": 1565.1223230809794,
           "rank": null,
           "valid_from": null,
-          "valid_to": "2026-12-08",
+          "valid_to": "2026-12-09",
           "source": "uefa_official_results",
           "matches": 18,
           "team_id": "50143"
@@ -5754,7 +4893,7 @@
           "elo": 1422.1623185366022,
           "rank": null,
           "valid_from": null,
-          "valid_to": "2026-12-08",
+          "valid_to": "2026-12-09",
           "source": "uefa_official_results",
           "matches": 10,
           "team_id": "50120"
@@ -5765,7 +4904,7 @@
           "elo": 1493.6173100855265,
           "rank": null,
           "valid_from": null,
-          "valid_to": "2026-12-08",
+          "valid_to": "2026-12-09",
           "source": "uefa_official_results",
           "matches": 14,
           "team_id": "50104"
@@ -5877,7 +5016,7 @@
           "elo": 1524.5159930517289,
           "rank": null,
           "valid_from": null,
-          "valid_to": "2026-12-08",
+          "valid_to": "2026-12-09",
           "source": "uefa_official_results",
           "matches": 16,
           "team_id": "52359"
@@ -5888,7 +5027,7 @@
           "elo": 1551.33869219636,
           "rank": null,
           "valid_from": null,
-          "valid_to": "2026-12-08",
+          "valid_to": "2026-12-09",
           "source": "uefa_official_results",
           "matches": 10,
           "team_id": "79940"
@@ -6000,7 +5139,7 @@
           "elo": 1492.640103461065,
           "rank": null,
           "valid_from": null,
-          "valid_to": "2026-12-08",
+          "valid_to": "2026-12-09",
           "source": "uefa_official_results",
           "matches": 10,
           "team_id": "50019"
@@ -6011,7 +5150,7 @@
           "elo": 1540.148125390738,
           "rank": null,
           "valid_from": null,
-          "valid_to": "2026-12-08",
+          "valid_to": "2026-12-09",
           "source": "uefa_official_results",
           "matches": 10,
           "team_id": "52818"
@@ -6123,7 +5262,7 @@
           "elo": 1468.8001295246647,
           "rank": null,
           "valid_from": null,
-          "valid_to": "2026-12-08",
+          "valid_to": "2026-12-09",
           "source": "uefa_official_results",
           "matches": 10,
           "team_id": "80409"
@@ -6134,7 +5273,7 @@
           "elo": 1515.4457015028079,
           "rank": null,
           "valid_from": null,
-          "valid_to": "2026-12-08",
+          "valid_to": "2026-12-09",
           "source": "uefa_official_results",
           "matches": 10,
           "team_id": "4608"
@@ -6246,7 +5385,7 @@
           "elo": 1479.0154053195379,
           "rank": null,
           "valid_from": null,
-          "valid_to": "2026-12-08",
+          "valid_to": "2026-12-09",
           "source": "uefa_official_results",
           "matches": 10,
           "team_id": "74233"
@@ -6257,7 +5396,7 @@
           "elo": 1464.9430687873046,
           "rank": null,
           "valid_from": null,
-          "valid_to": "2026-12-08",
+          "valid_to": "2026-12-09",
           "source": "uefa_official_results",
           "matches": 24,
           "team_id": "2609532"
@@ -6369,7 +5508,7 @@
           "elo": 1523.5256031629701,
           "rank": null,
           "valid_from": null,
-          "valid_to": "2026-12-08",
+          "valid_to": "2026-12-09",
           "source": "uefa_official_results",
           "matches": 18,
           "team_id": "88148"
@@ -6380,7 +5519,7 @@
           "elo": 1456.3170993766294,
           "rank": null,
           "valid_from": null,
-          "valid_to": "2026-12-08",
+          "valid_to": "2026-12-09",
           "source": "uefa_official_results",
           "matches": 18,
           "team_id": "2605907"
@@ -6492,7 +5631,7 @@
           "elo": 1500.2319954191107,
           "rank": null,
           "valid_from": null,
-          "valid_to": "2026-12-08",
+          "valid_to": "2026-12-09",
           "source": "uefa_official_results",
           "matches": 18,
           "team_id": "52816"
@@ -6503,7 +5642,7 @@
           "elo": 1479.0154053195379,
           "rank": null,
           "valid_from": null,
-          "valid_to": "2026-12-08",
+          "valid_to": "2026-12-09",
           "source": "uefa_official_results",
           "matches": 10,
           "team_id": "74233"
@@ -6615,7 +5754,7 @@
           "elo": 1617.8017087812905,
           "rank": null,
           "valid_from": null,
-          "valid_to": "2026-12-08",
+          "valid_to": "2026-12-09",
           "source": "uefa_official_results",
           "matches": 30,
           "team_id": "52336"
@@ -6626,7 +5765,7 @@
           "elo": 1523.5256031629701,
           "rank": null,
           "valid_from": null,
-          "valid_to": "2026-12-08",
+          "valid_to": "2026-12-09",
           "source": "uefa_official_results",
           "matches": 18,
           "team_id": "88148"
@@ -6738,7 +5877,7 @@
           "elo": 1565.1223230809794,
           "rank": null,
           "valid_from": null,
-          "valid_to": "2026-12-08",
+          "valid_to": "2026-12-09",
           "source": "uefa_official_results",
           "matches": 18,
           "team_id": "50143"
@@ -6749,7 +5888,7 @@
           "elo": 1467.0668608232606,
           "rank": null,
           "valid_from": null,
-          "valid_to": "2026-12-08",
+          "valid_to": "2026-12-09",
           "source": "uefa_official_results",
           "matches": 6,
           "team_id": "87960"
@@ -6861,7 +6000,7 @@
           "elo": 1559.041419079737,
           "rank": null,
           "valid_from": null,
-          "valid_to": "2026-12-08",
+          "valid_to": "2026-12-09",
           "source": "uefa_official_results",
           "matches": 16,
           "team_id": "50023"
@@ -6872,7 +6011,7 @@
           "elo": 1423.4369723424213,
           "rank": null,
           "valid_from": null,
-          "valid_to": "2026-12-08",
+          "valid_to": "2026-12-09",
           "source": "uefa_official_results",
           "matches": 26,
           "team_id": "2605572"
@@ -6984,7 +6123,7 @@
           "elo": 1582.0784854585595,
           "rank": null,
           "valid_from": null,
-          "valid_to": "2026-12-08",
+          "valid_to": "2026-12-09",
           "source": "uefa_official_results",
           "matches": 26,
           "team_id": "75795"
@@ -6995,7 +6134,7 @@
           "elo": 1524.5159930517289,
           "rank": null,
           "valid_from": null,
-          "valid_to": "2026-12-08",
+          "valid_to": "2026-12-09",
           "source": "uefa_official_results",
           "matches": 16,
           "team_id": "52359"
@@ -7107,7 +6246,7 @@
           "elo": 1543.4932545031152,
           "rank": null,
           "valid_from": null,
-          "valid_to": "2026-12-08",
+          "valid_to": "2026-12-09",
           "source": "uefa_official_results",
           "matches": 26,
           "team_id": "50069"
@@ -7118,7 +6257,7 @@
           "elo": 1505.420661627726,
           "rank": null,
           "valid_from": null,
-          "valid_to": "2026-12-08",
+          "valid_to": "2026-12-09",
           "source": "uefa_official_results",
           "matches": 6,
           "team_id": "52731"
@@ -7230,7 +6369,7 @@
           "elo": 1515.4457015028079,
           "rank": null,
           "valid_from": null,
-          "valid_to": "2026-12-08",
+          "valid_to": "2026-12-09",
           "source": "uefa_official_results",
           "matches": 10,
           "team_id": "4608"
@@ -7241,7 +6380,7 @@
           "elo": 1507.1992200565517,
           "rank": null,
           "valid_from": null,
-          "valid_to": "2026-12-08",
+          "valid_to": "2026-12-09",
           "source": "uefa_official_results",
           "matches": 26,
           "team_id": "52770"
@@ -7353,7 +6492,7 @@
           "elo": 1539.634042040248,
           "rank": null,
           "valid_from": null,
-          "valid_to": "2026-12-08",
+          "valid_to": "2026-12-09",
           "source": "uefa_official_results",
           "matches": 28,
           "team_id": "50084"
@@ -7364,7 +6503,7 @@
           "elo": 1561.5024813848718,
           "rank": null,
           "valid_from": null,
-          "valid_to": "2026-12-08",
+          "valid_to": "2026-12-09",
           "source": "uefa_official_results",
           "matches": 6,
           "team_id": "2601105"
@@ -7476,7 +6615,7 @@
           "elo": 1464.9430687873046,
           "rank": null,
           "valid_from": null,
-          "valid_to": "2026-12-08",
+          "valid_to": "2026-12-09",
           "source": "uefa_official_results",
           "matches": 24,
           "team_id": "2609532"
@@ -7487,7 +6626,7 @@
           "elo": 1422.1623185366022,
           "rank": null,
           "valid_from": null,
-          "valid_to": "2026-12-08",
+          "valid_to": "2026-12-09",
           "source": "uefa_official_results",
           "matches": 10,
           "team_id": "50120"
@@ -7599,7 +6738,7 @@
           "elo": 1559.4195951460872,
           "rank": null,
           "valid_from": null,
-          "valid_to": "2026-12-08",
+          "valid_to": "2026-12-09",
           "source": "uefa_official_results",
           "matches": 14,
           "team_id": "8538"
@@ -7610,7 +6749,7 @@
           "elo": 1538.0819887966682,
           "rank": null,
           "valid_from": null,
-          "valid_to": "2026-12-08",
+          "valid_to": "2026-12-09",
           "source": "uefa_official_results",
           "matches": 6,
           "team_id": "52883"
@@ -7722,7 +6861,7 @@
           "elo": 1540.148125390738,
           "rank": null,
           "valid_from": null,
-          "valid_to": "2026-12-08",
+          "valid_to": "2026-12-09",
           "source": "uefa_official_results",
           "matches": 10,
           "team_id": "52818"
@@ -7733,7 +6872,7 @@
           "elo": 1421.039857569954,
           "rank": null,
           "valid_from": null,
-          "valid_to": "2026-12-08",
+          "valid_to": "2026-12-09",
           "source": "uefa_official_results",
           "matches": 28,
           "team_id": "79970"
@@ -7845,7 +6984,7 @@
           "elo": 1493.6173100855265,
           "rank": null,
           "valid_from": null,
-          "valid_to": "2026-12-08",
+          "valid_to": "2026-12-09",
           "source": "uefa_official_results",
           "matches": 14,
           "team_id": "50104"
@@ -7856,7 +6995,7 @@
           "elo": 1499.640707508634,
           "rank": null,
           "valid_from": null,
-          "valid_to": "2026-12-08",
+          "valid_to": "2026-12-09",
           "source": "uefa_official_results",
           "matches": 18,
           "team_id": "2607924"
@@ -7968,7 +7107,7 @@
           "elo": 1530.4504282322978,
           "rank": null,
           "valid_from": null,
-          "valid_to": "2026-12-08",
+          "valid_to": "2026-12-09",
           "source": "uefa_official_results",
           "matches": 24,
           "team_id": "2606501"
@@ -7979,7 +7118,7 @@
           "elo": 1565.6718534630318,
           "rank": null,
           "valid_from": null,
-          "valid_to": "2026-12-08",
+          "valid_to": "2026-12-09",
           "source": "uefa_official_results",
           "matches": 24,
           "team_id": "52709"
@@ -8091,7 +7230,7 @@
           "elo": 1529.064333540253,
           "rank": null,
           "valid_from": null,
-          "valid_to": "2026-12-08",
+          "valid_to": "2026-12-09",
           "source": "uefa_official_results",
           "matches": 10,
           "team_id": "62169"
@@ -8102,7 +7241,7 @@
           "elo": 1443.4690460084355,
           "rank": null,
           "valid_from": null,
-          "valid_to": "2026-12-08",
+          "valid_to": "2026-12-09",
           "source": "uefa_official_results",
           "matches": 16,
           "team_id": "2605905"
@@ -8214,7 +7353,7 @@
           "elo": 1551.33869219636,
           "rank": null,
           "valid_from": null,
-          "valid_to": "2026-12-08",
+          "valid_to": "2026-12-09",
           "source": "uefa_official_results",
           "matches": 10,
           "team_id": "79940"
@@ -8225,7 +7364,7 @@
           "elo": 1427.4162680488264,
           "rank": null,
           "valid_from": null,
-          "valid_to": "2026-12-08",
+          "valid_to": "2026-12-09",
           "source": "uefa_official_results",
           "matches": 28,
           "team_id": "52350"
@@ -8337,7 +7476,7 @@
           "elo": 1481.4983582518853,
           "rank": null,
           "valid_from": null,
-          "valid_to": "2026-12-08",
+          "valid_to": "2026-12-09",
           "source": "uefa_official_results",
           "matches": 14,
           "team_id": "63401"
@@ -8348,7 +7487,7 @@
           "elo": 1492.640103461065,
           "rank": null,
           "valid_from": null,
-          "valid_to": "2026-12-08",
+          "valid_to": "2026-12-09",
           "source": "uefa_official_results",
           "matches": 10,
           "team_id": "50019"
@@ -8460,7 +7599,7 @@
           "elo": 1455.963233158412,
           "rank": null,
           "valid_from": null,
-          "valid_to": "2026-12-08",
+          "valid_to": "2026-12-09",
           "source": "uefa_official_results",
           "matches": 12,
           "team_id": "2608297"
@@ -8471,7 +7610,7 @@
           "elo": 1468.8001295246647,
           "rank": null,
           "valid_from": null,
-          "valid_to": "2026-12-08",
+          "valid_to": "2026-12-09",
           "source": "uefa_official_results",
           "matches": 10,
           "team_id": "80409"
@@ -8583,7 +7722,7 @@
           "elo": 1456.3170993766294,
           "rank": null,
           "valid_from": null,
-          "valid_to": "2026-12-08",
+          "valid_to": "2026-12-09",
           "source": "uefa_official_results",
           "matches": 18,
           "team_id": "2605907"
@@ -8594,7 +7733,7 @@
           "elo": 1591.4445073450695,
           "rank": null,
           "valid_from": null,
-          "valid_to": "2026-12-08",
+          "valid_to": "2026-12-09",
           "source": "uefa_official_results",
           "matches": 21,
           "team_id": "59880"
@@ -8706,7 +7845,7 @@
           "elo": 1537.5973445574546,
           "rank": null,
           "valid_from": null,
-          "valid_to": "2026-12-08",
+          "valid_to": "2026-12-09",
           "source": "uefa_official_results",
           "matches": 23,
           "team_id": "59333"
@@ -8717,7 +7856,7 @@
           "elo": 1541.8512780694628,
           "rank": null,
           "valid_from": null,
-          "valid_to": "2026-12-08",
+          "valid_to": "2026-12-09",
           "source": "uefa_official_results",
           "matches": 21,
           "team_id": "50124"
@@ -8826,49 +7965,49 @@
         "home": {
           "club": "Galatasaray",
           "country": null,
-          "elo": 1505.2555123312795,
+          "elo": 1507.4267268311025,
           "rank": null,
           "valid_from": null,
-          "valid_to": "2026-12-08",
+          "valid_to": "2026-12-09",
           "source": "uefa_official_results",
-          "matches": 17,
+          "matches": 18,
           "team_id": "50067"
         },
         "away": {
           "club": "Feyenoord",
           "country": null,
-          "elo": 1424.4376125863905,
+          "elo": 1418.467792337276,
           "rank": null,
           "valid_from": null,
-          "valid_to": "2026-12-08",
+          "valid_to": "2026-12-09",
           "source": "uefa_official_results",
-          "matches": 15,
+          "matches": 16,
           "team_id": "52749"
         },
-        "adjusted_elo_difference": 145.81789974488902,
+        "adjusted_elo_difference": 153.95893449382652,
         "basis": "clubelo_with_point_in_time_uefa_fallback"
       },
       "expected_goals_90m": {
-        "home": 2.246320068382705,
-        "away": 0.9703465982839616
+        "home": 2.44300548366877,
+        "away": 1.0069945163312304
       },
       "expected_goals_basis": {
         "method": "official_uefa_recent_totals_bayesian_shrinkage",
-        "expected_total_goals": 3.216666666666667,
+        "expected_total_goals": 3.45,
         "team_histories_used": [
           {
             "side": "home",
             "team_id": "50067",
             "matches": 10,
-            "shrunk_total_goals": 3.216666666666667,
-            "raw_average_total_goals": 3.5
+            "shrunk_total_goals": 3.4833333333333334,
+            "raw_average_total_goals": 3.9
           },
           {
             "side": "away",
             "team_id": "52749",
             "matches": 10,
-            "shrunk_total_goals": 3.216666666666667,
-            "raw_average_total_goals": 3.5
+            "shrunk_total_goals": 3.4166666666666665,
+            "raw_average_total_goals": 3.8
           }
         ],
         "prior_total_goals": 2.65,
@@ -8876,58 +8015,58 @@
         "recent_match_limit": 10
       },
       "probabilities_90m": {
-        "home_win": 0.6619275552685726,
-        "draw": 0.1883394543978971,
-        "away_win": 0.14973299033353019
+        "home_win": 0.6891654219482231,
+        "draw": 0.17324393702606333,
+        "away_win": 0.1375906410257136
       },
       "uncertainty_90m": {
         "method": "recalculate over adjusted Elo difference +/- configured band",
         "elo_points_plus_minus": 75.0,
         "intervals": {
           "home_win": {
-            "low": 0.5250552623834359,
-            "high": 0.7672751419907349
+            "low": 0.5514212513256029,
+            "high": 0.791808252083426
           },
           "draw": {
-            "low": 0.14937085204929237,
-            "high": 0.22129773176282058
+            "low": 0.13368964440278738,
+            "high": 0.20880357080545842
           },
           "away_win": {
-            "low": 0.0833540059599727,
-            "high": 0.2536470058537432
+            "low": 0.07450210351378658,
+            "high": 0.2397751778689387
           }
         }
       },
       "most_likely_scores_90m": [
         {
-          "score": "2-0",
-          "home_goals": 2,
-          "away_goals": 0,
-          "probability": 0.10114468457950619
-        },
-        {
           "score": "2-1",
           "home_goals": 2,
           "away_goals": 1,
-          "probability": 0.0981454006162281
+          "probability": 0.09540077359751048
         },
         {
-          "score": "1-0",
-          "home_goals": 1,
+          "score": "2-0",
+          "home_goals": 2,
           "away_goals": 0,
-          "probability": 0.09005367133841068
+          "probability": 0.09473812622642955
         },
         {
           "score": "1-1",
           "home_goals": 1,
           "away_goals": 1,
-          "probability": 0.0873832736462087
+          "probability": 0.07810115387399202
         },
         {
-          "score": "3-0",
+          "score": "3-1",
           "home_goals": 3,
+          "away_goals": 1,
+          "probability": 0.0776882043483203
+        },
+        {
+          "score": "1-0",
+          "home_goals": 1,
           "away_goals": 0,
-          "probability": 0.07573444492706116
+          "probability": 0.07755866850053653
         }
       ],
       "qualification": null,
@@ -8952,7 +8091,7 @@
           "elo": 1609.0357695175219,
           "rank": null,
           "valid_from": null,
-          "valid_to": "2026-12-08",
+          "valid_to": "2026-12-09",
           "source": "uefa_official_results",
           "matches": 19,
           "team_id": "50051"
@@ -8963,7 +8102,7 @@
           "elo": 1498.5045990591207,
           "rank": null,
           "valid_from": null,
-          "valid_to": "2026-12-08",
+          "valid_to": "2026-12-09",
           "source": "uefa_official_results",
           "matches": 7,
           "team_id": "63405"
@@ -9075,7 +8214,7 @@
           "elo": 1533.581427733337,
           "rank": null,
           "valid_from": null,
-          "valid_to": "2026-12-08",
+          "valid_to": "2026-12-09",
           "source": "uefa_official_results",
           "matches": 15,
           "team_id": "50138"
@@ -9086,7 +8225,7 @@
           "elo": 1578.0776265590885,
           "rank": null,
           "valid_from": null,
-          "valid_to": "2026-12-08",
+          "valid_to": "2026-12-09",
           "source": "uefa_official_results",
           "matches": 17,
           "team_id": "7889"
@@ -9195,12 +8334,12 @@
         "home": {
           "club": "Aston Villa",
           "country": null,
-          "elo": 1628.7257052534587,
+          "elo": 1628.0081018990618,
           "rank": null,
           "valid_from": null,
-          "valid_to": "2026-12-08",
+          "valid_to": "2026-12-09",
           "source": "uefa_official_results",
-          "matches": 20,
+          "matches": 21,
           "team_id": "52683"
         },
         "away": {
@@ -9209,28 +8348,28 @@
           "elo": 1523.804172584103,
           "rank": null,
           "valid_from": null,
-          "valid_to": "2026-12-08",
+          "valid_to": "2026-12-09",
           "source": "uefa_official_results",
           "matches": 15,
           "team_id": "52758"
         },
-        "adjusted_elo_difference": 169.92153266935566,
+        "adjusted_elo_difference": 169.2039293149587,
         "basis": "clubelo_with_point_in_time_uefa_fallback"
       },
       "expected_goals_90m": {
-        "home": 2.1923334797942737,
-        "away": 0.8243331868723929
+        "home": 2.1414618471016653,
+        "away": 0.8085381528983349
       },
       "expected_goals_basis": {
         "method": "official_uefa_recent_totals_bayesian_shrinkage",
-        "expected_total_goals": 3.0166666666666666,
+        "expected_total_goals": 2.95,
         "team_histories_used": [
           {
             "side": "home",
             "team_id": "52683",
             "matches": 10,
-            "shrunk_total_goals": 3.216666666666667,
-            "raw_average_total_goals": 3.5
+            "shrunk_total_goals": 3.0833333333333335,
+            "raw_average_total_goals": 3.3
           },
           {
             "side": "away",
@@ -9245,25 +8384,25 @@
         "recent_match_limit": 10
       },
       "probabilities_90m": {
-        "home_win": 0.6860801778528989,
-        "draw": 0.18643955785054675,
-        "away_win": 0.12748026429655426
+        "home_win": 0.6802814093545015,
+        "draw": 0.1906169848856837,
+        "away_win": 0.12910160575981464
       },
       "uncertainty_90m": {
         "method": "recalculate over adjusted Elo difference +/- configured band",
         "elo_points_plus_minus": 75.0,
         "intervals": {
           "home_win": {
-            "low": 0.5611670942458526,
-            "high": 0.7794320030320314
+            "low": 0.5561716237796763,
+            "high": 0.7736050482148397
           },
           "draw": {
-            "low": 0.148885594297239,
-            "high": 0.2218022161172571
+            "low": 0.15328717210317952,
+            "high": 0.22548935719572302
           },
           "away_win": {
-            "low": 0.07168240267072942,
-            "high": 0.21703068963689018
+            "low": 0.07310777968198079,
+            "high": 0.2183390190246005
           }
         }
       },
@@ -9272,31 +8411,31 @@
           "score": "2-0",
           "home_goals": 2,
           "away_goals": 0,
-          "probability": 0.11767111758907983
+          "probability": 0.12001311284288901
         },
         {
           "score": "1-0",
           "home_goals": 1,
           "away_goals": 0,
-          "probability": 0.10734782702868907
+          "probability": 0.1120852216025415
         },
         {
           "score": "2-1",
           "home_goals": 2,
           "away_goals": 1,
-          "probability": 0.09700020736504227
+          "probability": 0.09703518058156893
         },
         {
           "score": "1-1",
           "home_goals": 1,
           "away_goals": 1,
-          "probability": 0.08849037635838565
+          "probability": 0.09062517804171946
         },
         {
           "score": "3-0",
           "home_goals": 3,
           "away_goals": 0,
-          "probability": 0.08599144356511622
+          "probability": 0.08566783410165124
         }
       ],
       "qualification": null,
@@ -9321,7 +8460,7 @@
           "elo": 1530.6729035544436,
           "rank": null,
           "valid_from": null,
-          "valid_to": "2026-12-08",
+          "valid_to": "2026-12-09",
           "source": "uefa_official_results",
           "matches": 17,
           "team_id": "50064"
@@ -9329,24 +8468,24 @@
         "away": {
           "club": "Slavia Praha",
           "country": null,
-          "elo": 1400.1506266921858,
+          "elo": 1423.8584814758078,
           "rank": null,
           "valid_from": null,
-          "valid_to": "2026-12-08",
+          "valid_to": "2026-12-09",
           "source": "uefa_official_results",
-          "matches": 13,
+          "matches": 14,
           "team_id": "52498"
         },
-        "adjusted_elo_difference": 195.52227686225774,
+        "adjusted_elo_difference": 171.81442207863574,
         "basis": "clubelo_with_point_in_time_uefa_fallback"
       },
       "expected_goals_90m": {
-        "home": 2.1266131147394267,
-        "away": 0.6900535519272397
+        "home": 2.174548439457238,
+        "away": 0.8087848938760955
       },
       "expected_goals_basis": {
         "method": "official_uefa_recent_totals_bayesian_shrinkage",
-        "expected_total_goals": 2.8166666666666664,
+        "expected_total_goals": 2.9833333333333334,
         "team_histories_used": [
           {
             "side": "home",
@@ -9359,8 +8498,8 @@
             "side": "away",
             "team_id": "52498",
             "matches": 10,
-            "shrunk_total_goals": 3.0166666666666666,
-            "raw_average_total_goals": 3.2
+            "shrunk_total_goals": 3.35,
+            "raw_average_total_goals": 3.7
           }
         ],
         "prior_total_goals": 2.65,
@@ -9368,25 +8507,25 @@
         "recent_match_limit": 10
       },
       "probabilities_90m": {
-        "home_win": 0.7063931744119254,
-        "draw": 0.18552821187102578,
-        "away_win": 0.10807861371704872
+        "home_win": 0.686474185764673,
+        "draw": 0.1873614023138699,
+        "away_win": 0.1261644119214571
       },
       "uncertainty_90m": {
         "method": "recalculate over adjusted Elo difference +/- configured band",
         "elo_points_plus_minus": 75.0,
         "intervals": {
           "home_win": {
-            "low": 0.5941730316641799,
-            "high": 0.7882690058540349
+            "low": 0.5627894337437644,
+            "high": 0.7788470764271298
           },
           "draw": {
-            "low": 0.15010990835829985,
-            "high": 0.2218481734312808
+            "low": 0.15001277858942896,
+            "high": 0.22273758685630296
           },
           "away_win": {
-            "low": 0.06162108578766516,
-            "high": 0.1839787949045393
+            "low": 0.07114014498344122,
+            "high": 0.21447297939993254
           }
         }
       },
@@ -9395,31 +8534,31 @@
           "score": "2-0",
           "home_goals": 2,
           "away_goals": 0,
-          "probability": 0.13523543799279733
+          "probability": 0.11969353968272076
         },
         {
           "score": "1-0",
           "home_goals": 1,
           "away_goals": 0,
-          "probability": 0.1271838653260329
-        },
-        {
-          "score": "3-0",
-          "home_goals": 3,
-          "away_goals": 0,
-          "probability": 0.0958644853376711
+          "probability": 0.11008588037026758
         },
         {
           "score": "2-1",
           "home_goals": 2,
           "away_goals": 1,
-          "probability": 0.0933196943333658
+          "probability": 0.09680632678994354
         },
         {
           "score": "1-1",
           "home_goals": 1,
           "away_goals": 1,
-          "probability": 0.0877636780160647
+          "probability": 0.0890357970725234
+        },
+        {
+          "score": "3-0",
+          "home_goals": 3,
+          "away_goals": 0,
+          "probability": 0.08675979997672446
         }
       ],
       "qualification": null,
@@ -9444,7 +8583,7 @@
           "elo": 1474.3454533447118,
           "rank": null,
           "valid_from": null,
-          "valid_to": "2026-12-08",
+          "valid_to": "2026-12-09",
           "source": "uefa_official_results",
           "matches": 17,
           "team_id": "75797"
@@ -9455,7 +8594,7 @@
           "elo": 1441.4374491949004,
           "rank": null,
           "valid_from": null,
-          "valid_to": "2026-12-08",
+          "valid_to": "2026-12-09",
           "source": "uefa_official_results",
           "matches": 23,
           "team_id": "52797"
@@ -9567,7 +8706,7 @@
           "elo": 1514.7263397103736,
           "rank": null,
           "valid_from": null,
-          "valid_to": "2026-12-08",
+          "valid_to": "2026-12-09",
           "source": "uefa_official_results",
           "matches": 17,
           "team_id": "50107"
@@ -9575,20 +8714,20 @@
         "away": {
           "club": "Club Brugge",
           "country": null,
-          "elo": 1523.7991711887862,
+          "elo": 1513.3872927605214,
           "rank": null,
           "valid_from": null,
-          "valid_to": "2026-12-08",
+          "valid_to": "2026-12-09",
           "source": "uefa_official_results",
-          "matches": 19,
+          "matches": 20,
           "team_id": "50043"
         },
-        "adjusted_elo_difference": 55.92716852158742,
+        "adjusted_elo_difference": 66.33904694985222,
         "basis": "clubelo_with_point_in_time_uefa_fallback"
       },
       "expected_goals_90m": {
-        "home": 1.9036688539947373,
-        "away": 1.379664479338596
+        "home": 1.9513704794777262,
+        "away": 1.331962853855607
       },
       "expected_goals_basis": {
         "method": "official_uefa_recent_totals_bayesian_shrinkage",
@@ -9614,25 +8753,25 @@
         "recent_match_limit": 10
       },
       "probabilities_90m": {
-        "home_win": 0.498034190341213,
-        "draw": 0.2230006090959334,
-        "away_win": 0.2789652005628535
+        "home_win": 0.5190034285717369,
+        "draw": 0.2199153798927608,
+        "away_win": 0.2610811915355022
       },
       "uncertainty_90m": {
         "method": "recalculate over adjusted Elo difference +/- configured band",
         "elo_points_plus_minus": 75.0,
         "intervals": {
           "home_win": {
-            "low": 0.3470451157784006,
-            "high": 0.6408258283664687
+            "low": 0.3673712125551363,
+            "high": 0.658563674829388
           },
           "draw": {
-            "low": 0.19269828330262978,
-            "high": 0.2308734991211192
+            "low": 0.18743688740983985,
+            "high": 0.230900559552804
           },
           "away_win": {
-            "low": 0.1664758883309016,
-            "high": 0.4229943796830628
+            "low": 0.15399943776077207,
+            "high": 0.4019198264977253
           }
         }
       },
@@ -9641,31 +8780,31 @@
           "score": "1-1",
           "home_goals": 1,
           "away_goals": 1,
-          "probability": 0.0984994333925146
+          "probability": 0.09747679617008638
         },
         {
           "score": "2-1",
           "home_goals": 2,
           "away_goals": 1,
-          "probability": 0.09375515174272961
+          "probability": 0.09510667124018703
         },
         {
           "score": "1-0",
           "home_goals": 1,
           "away_goals": 0,
-          "probability": 0.07139375903896195
+          "probability": 0.07318281879102123
         },
         {
           "score": "2-0",
           "home_goals": 2,
           "away_goals": 0,
-          "probability": 0.06795503772603854
+          "probability": 0.07140339609688331
         },
         {
           "score": "1-2",
           "home_goals": 1,
           "away_goals": 2,
-          "probability": 0.06794808474331518
+          "probability": 0.06491773580570477
         }
       ],
       "qualification": null,
@@ -9687,49 +8826,49 @@
         "home": {
           "club": "AEK Athens",
           "country": null,
-          "elo": 1526.9113212283828,
+          "elo": 1524.7401067285598,
           "rank": null,
           "valid_from": null,
-          "valid_to": "2026-12-08",
+          "valid_to": "2026-12-09",
           "source": "uefa_official_results",
-          "matches": 23,
+          "matches": 24,
           "team_id": "50129"
         },
         "away": {
           "club": "Roma",
           "country": null,
-          "elo": 1545.289599250614,
+          "elo": 1543.994593082129,
           "rank": null,
           "valid_from": null,
-          "valid_to": "2026-12-08",
+          "valid_to": "2026-12-09",
           "source": "uefa_official_results",
-          "matches": 15,
+          "matches": 16,
           "team_id": "50137"
         },
-        "adjusted_elo_difference": 46.62172197776886,
+        "adjusted_elo_difference": 45.74551364643071,
         "basis": "clubelo_with_point_in_time_uefa_fallback"
       },
       "expected_goals_90m": {
-        "home": 1.7661969929449548,
-        "away": 1.350469673721712
+        "home": 1.7811841279936154,
+        "away": 1.3688158720063845
       },
       "expected_goals_basis": {
         "method": "official_uefa_recent_totals_bayesian_shrinkage",
-        "expected_total_goals": 3.1166666666666667,
+        "expected_total_goals": 3.15,
         "team_histories_used": [
           {
             "side": "home",
             "team_id": "50129",
             "matches": 10,
-            "shrunk_total_goals": 2.8833333333333333,
-            "raw_average_total_goals": 3.0
+            "shrunk_total_goals": 3.15,
+            "raw_average_total_goals": 3.4
           },
           {
             "side": "away",
             "team_id": "50137",
             "matches": 10,
-            "shrunk_total_goals": 3.35,
-            "raw_average_total_goals": 3.7
+            "shrunk_total_goals": 3.15,
+            "raw_average_total_goals": 3.4
           }
         ],
         "prior_total_goals": 2.65,
@@ -9737,25 +8876,25 @@
         "recent_match_limit": 10
       },
       "probabilities_90m": {
-        "home_win": 0.47306391832752737,
-        "draw": 0.23243805332471928,
-        "away_win": 0.2944980283477534
+        "home_win": 0.47256699638252087,
+        "draw": 0.23116882994063478,
+        "away_win": 0.29626417367684443
       },
       "uncertainty_90m": {
         "method": "recalculate over adjusted Elo difference +/- configured band",
         "elo_points_plus_minus": 75.0,
         "intervals": {
           "home_win": {
-            "low": 0.32733395100968443,
-            "high": 0.6148566147438601
+            "low": 0.3261142625374547,
+            "high": 0.61528151993656
           },
           "draw": {
-            "low": 0.20518577001607483,
-            "high": 0.23778275161299106
+            "low": 0.20395903053436326,
+            "high": 0.23636061368905192
           },
           "away_win": {
-            "low": 0.179957615240065,
-            "high": 0.43688443712237446
+            "low": 0.18075944952907672,
+            "high": 0.43967197074332665
           }
         }
       },
@@ -9764,31 +8903,31 @@
           "score": "1-1",
           "home_goals": 1,
           "away_goals": 1,
-          "probability": 0.10567543977303945
+          "probability": 0.1044786515873037
         },
         {
           "score": "2-1",
           "home_goals": 2,
           "away_goals": 1,
-          "probability": 0.093321821977639
+          "probability": 0.09304785796074017
         },
         {
           "score": "1-0",
           "home_goals": 1,
           "away_goals": 0,
-          "probability": 0.0782508795490477
+          "probability": 0.07632776162520738
         },
         {
           "score": "1-2",
           "home_goals": 1,
           "away_goals": 2,
-          "probability": 0.0713557383353475
+          "probability": 0.07150601828926316
         },
         {
           "score": "2-0",
           "home_goals": 2,
           "away_goals": 0,
-          "probability": 0.06910323407741296
+          "probability": 0.06797689876604979
         }
       ],
       "qualification": null,
@@ -9813,7 +8952,7 @@
           "elo": 1552.450567738548,
           "rank": null,
           "valid_from": null,
-          "valid_to": "2026-12-08",
+          "valid_to": "2026-12-09",
           "source": "uefa_official_results",
           "matches": 25,
           "team_id": "52692"
@@ -9821,24 +8960,24 @@
         "away": {
           "club": "Villarreal",
           "country": null,
-          "elo": 1421.0817064443956,
+          "elo": 1436.036990555594,
           "rank": null,
           "valid_from": null,
-          "valid_to": "2026-12-08",
+          "valid_to": "2026-12-09",
           "source": "uefa_official_results",
-          "matches": 13,
+          "matches": 14,
           "team_id": "70691"
         },
-        "adjusted_elo_difference": 196.36886129415234,
+        "adjusted_elo_difference": 181.413577182954,
         "basis": "clubelo_with_point_in_time_uefa_fallback"
       },
       "expected_goals_90m": {
-        "home": 2.3559222143373235,
-        "away": 0.7607444523293432
+        "home": 2.428612509808893,
+        "away": 0.8547208235244401
       },
       "expected_goals_basis": {
         "method": "official_uefa_recent_totals_bayesian_shrinkage",
-        "expected_total_goals": 3.1166666666666667,
+        "expected_total_goals": 3.283333333333333,
         "team_histories_used": [
           {
             "side": "home",
@@ -9851,8 +8990,8 @@
             "side": "away",
             "team_id": "70691",
             "matches": 10,
-            "shrunk_total_goals": 3.4833333333333334,
-            "raw_average_total_goals": 3.9
+            "shrunk_total_goals": 3.816666666666667,
+            "raw_average_total_goals": 4.4
           }
         ],
         "prior_total_goals": 2.65,
@@ -9860,25 +8999,25 @@
         "recent_match_limit": 10
       },
       "probabilities_90m": {
-        "home_win": 0.7299255090013498,
-        "draw": 0.1672329815935846,
-        "away_win": 0.10284150940506563
+        "home_win": 0.7206700325518216,
+        "draw": 0.16639136710095434,
+        "away_win": 0.11293860034722394
       },
       "uncertainty_90m": {
         "method": "recalculate over adjusted Elo difference +/- configured band",
         "elo_points_plus_minus": 75.0,
         "intervals": {
           "home_win": {
-            "low": 0.6144143260336148,
-            "high": 0.8120913514474593
+            "low": 0.5967299978302427,
+            "high": 0.8096937753725121
           },
           "draw": {
-            "low": 0.13106621442932614,
-            "high": 0.20530440602729508
+            "low": 0.12874337363986688,
+            "high": 0.20435312091990832
           },
           "away_win": {
-            "low": 0.05684243412321466,
-            "high": 0.18028126793909027
+            "low": 0.06156285098762104,
+            "high": 0.19891688124984896
           }
         }
       },
@@ -9887,31 +9026,31 @@
           "score": "2-0",
           "home_goals": 2,
           "away_goals": 0,
-          "probability": 0.12295795290770692
-        },
-        {
-          "score": "1-0",
-          "home_goals": 1,
-          "away_goals": 0,
-          "probability": 0.10438201410846888
-        },
-        {
-          "score": "3-0",
-          "home_goals": 3,
-          "away_goals": 0,
-          "probability": 0.09655979089490307
+          "probability": 0.11060472081709918
         },
         {
           "score": "2-1",
           "home_goals": 2,
           "away_goals": 1,
-          "probability": 0.09353958054431066
+          "probability": 0.0945361580624818
+        },
+        {
+          "score": "1-0",
+          "home_goals": 1,
+          "away_goals": 0,
+          "probability": 0.09108469990200507
+        },
+        {
+          "score": "3-0",
+          "home_goals": 3,
+          "away_goals": 0,
+          "probability": 0.08953866954010907
         },
         {
           "score": "1-1",
           "home_goals": 1,
           "away_goals": 1,
-          "probability": 0.07940803815598094
+          "probability": 0.07785198971071829
         }
       ],
       "qualification": null,
@@ -9933,49 +9072,49 @@
         "home": {
           "club": "Sabah",
           "country": null,
-          "elo": 1496.080714075251,
+          "elo": 1481.1254299640527,
           "rank": null,
           "valid_from": null,
-          "valid_to": "2026-12-08",
+          "valid_to": "2026-12-09",
           "source": "uefa_official_results",
-          "matches": 19,
+          "matches": 20,
           "team_id": "2609356"
         },
         "away": {
           "club": "Napoli",
           "country": null,
-          "elo": 1454.4809485730304,
+          "elo": 1464.8928270012952,
           "rank": null,
           "valid_from": null,
-          "valid_to": "2026-12-08",
+          "valid_to": "2026-12-09",
           "source": "uefa_official_results",
-          "matches": 13,
+          "matches": 14,
           "team_id": "50136"
         },
-        "adjusted_elo_difference": 106.59976550222063,
+        "adjusted_elo_difference": 81.23260296275748,
         "basis": "clubelo_with_point_in_time_uefa_fallback"
       },
       "expected_goals_90m": {
-        "home": 2.043625926656361,
-        "away": 1.106374073343639
+        "home": 2.080135925874385,
+        "away": 1.3031974074589483
       },
       "expected_goals_basis": {
         "method": "official_uefa_recent_totals_bayesian_shrinkage",
-        "expected_total_goals": 3.15,
+        "expected_total_goals": 3.3833333333333333,
         "team_histories_used": [
           {
             "side": "home",
             "team_id": "2609356",
             "matches": 10,
-            "shrunk_total_goals": 3.283333333333333,
-            "raw_average_total_goals": 3.6
+            "shrunk_total_goals": 3.55,
+            "raw_average_total_goals": 4.0
           },
           {
             "side": "away",
             "team_id": "50136",
             "matches": 10,
-            "shrunk_total_goals": 3.0166666666666666,
-            "raw_average_total_goals": 3.2
+            "shrunk_total_goals": 3.216666666666667,
+            "raw_average_total_goals": 3.5
           }
         ],
         "prior_total_goals": 2.65,
@@ -9983,25 +9122,25 @@
         "recent_match_limit": 10
       },
       "probabilities_90m": {
-        "home_win": 0.5898998778895097,
-        "draw": 0.21040108355877435,
-        "away_win": 0.19969903855171592
+        "home_win": 0.5530629118861442,
+        "draw": 0.2105998339769074,
+        "away_win": 0.23633725413694848
       },
       "uncertainty_90m": {
         "method": "recalculate over adjusted Elo difference +/- configured band",
         "elo_points_plus_minus": 75.0,
         "intervals": {
           "home_win": {
-            "low": 0.44435035539018086,
-            "high": 0.712099674969215
+            "low": 0.39916301006015853,
+            "high": 0.6888936022197234
           },
           "draw": {
-            "low": 0.17311555677897536,
-            "high": 0.2338588324249586
+            "low": 0.17502639604542722,
+            "high": 0.2269517010595905
           },
           "away_win": {
-            "low": 0.11478476825180975,
-            "high": 0.3217908121848606
+            "low": 0.13608000173484944,
+            "high": 0.37388528888025085
           }
         }
       },
@@ -10010,31 +9149,31 @@
           "score": "2-1",
           "home_goals": 2,
           "away_goals": 1,
-          "probability": 0.09900373842188896
+          "probability": 0.0956766312828329
         },
         {
           "score": "1-1",
           "home_goals": 1,
           "away_goals": 1,
-          "probability": 0.09689027441912716
+          "probability": 0.09199074934741608
         },
         {
           "score": "2-0",
           "home_goals": 2,
           "away_goals": 0,
-          "probability": 0.0894848684610657
+          "probability": 0.07341683672421423
         },
         {
           "score": "1-0",
           "home_goals": 1,
           "away_goals": 0,
-          "probability": 0.08757460677500269
+          "probability": 0.0705884993485255
         },
         {
           "score": "3-1",
           "home_goals": 3,
           "away_goals": 1,
-          "probability": 0.06744220222495893
+          "probability": 0.06634013266601925
         }
       ],
       "qualification": null,
@@ -10056,49 +9195,49 @@
         "home": {
           "club": "Sporting CP",
           "country": null,
-          "elo": 1555.0423973588502,
+          "elo": 1556.337403527335,
           "rank": null,
           "valid_from": null,
-          "valid_to": "2026-12-08",
+          "valid_to": "2026-12-09",
           "source": "uefa_official_results",
-          "matches": 17,
+          "matches": 18,
           "team_id": "50149"
         },
         "away": {
           "club": "Barcelona",
           "country": null,
-          "elo": 1607.9065037569255,
+          "elo": 1614.5285584090134,
           "rank": null,
           "valid_from": null,
-          "valid_to": "2026-12-08",
+          "valid_to": "2026-12-09",
           "source": "uefa_official_results",
-          "matches": 17,
+          "matches": 18,
           "team_id": "50080"
         },
-        "adjusted_elo_difference": 12.135893601924636,
+        "adjusted_elo_difference": 6.808845118321642,
         "basis": "clubelo_with_point_in_time_uefa_fallback"
       },
       "expected_goals_90m": {
-        "home": 1.733483815211977,
-        "away": 1.6165161847880232
+        "home": 1.5888687551860146,
+        "away": 1.5277979114806521
       },
       "expected_goals_basis": {
         "method": "official_uefa_recent_totals_bayesian_shrinkage",
-        "expected_total_goals": 3.35,
+        "expected_total_goals": 3.1166666666666667,
         "team_histories_used": [
           {
             "side": "home",
             "team_id": "50149",
             "matches": 10,
-            "shrunk_total_goals": 2.75,
-            "raw_average_total_goals": 2.8
+            "shrunk_total_goals": 2.4166666666666665,
+            "raw_average_total_goals": 2.3
           },
           {
             "side": "away",
             "team_id": "50080",
             "matches": 10,
-            "shrunk_total_goals": 3.95,
-            "raw_average_total_goals": 4.6
+            "shrunk_total_goals": 3.816666666666667,
+            "raw_average_total_goals": 4.4
           }
         ],
         "prior_total_goals": 2.65,
@@ -10106,25 +9245,25 @@
         "recent_match_limit": 10
       },
       "probabilities_90m": {
-        "home_win": 0.41049725891536204,
-        "draw": 0.22792794119088805,
-        "away_win": 0.3615747998937498
+        "home_win": 0.39436383052781815,
+        "draw": 0.23767296328776166,
+        "away_win": 0.3679632061844201
       },
       "uncertainty_90m": {
         "method": "recalculate over adjusted Elo difference +/- configured band",
         "elo_points_plus_minus": 75.0,
         "intervals": {
           "home_win": {
-            "low": 0.2670250660208975,
-            "high": 0.563199819657446
+            "low": 0.2579317650476618,
+            "high": 0.541756327490011
           },
           "draw": {
-            "low": 0.2096722469337863,
-            "high": 0.22829432695913254
+            "low": 0.2219688084481419,
+            "high": 0.23778815738486522
           },
           "away_win": {
-            "low": 0.2271279334087677,
-            "high": 0.5146982314950859
+            "low": 0.2362748640618471,
+            "high": 0.5154731227310252
           }
         }
       },
@@ -10133,31 +9272,31 @@
           "score": "1-1",
           "home_goals": 1,
           "away_goals": 1,
-          "probability": 0.09831386667718714
+          "probability": 0.10754828859389248
         },
         {
           "score": "2-1",
           "home_goals": 2,
           "away_goals": 1,
-          "probability": 0.08521274834790599
+          "probability": 0.08544005771028211
         },
         {
           "score": "1-2",
           "home_goals": 1,
           "away_goals": 2,
-          "probability": 0.07946297833638248
-        },
-        {
-          "score": "2-2",
-          "home_goals": 2,
-          "away_goals": 2,
-          "probability": 0.06887389342732947
+          "probability": 0.0821560253485337
         },
         {
           "score": "1-0",
           "home_goals": 1,
           "away_goals": 0,
-          "probability": 0.060818362106333776
+          "probability": 0.07039431575715599
+        },
+        {
+          "score": "0-1",
+          "home_goals": 0,
+          "away_goals": 1,
+          "probability": 0.0676885918002091
         }
       ],
       "qualification": null,
@@ -10179,49 +9318,49 @@
         "home": {
           "club": "Man Utd",
           "country": null,
-          "elo": 1506.6135272466217,
+          "elo": 1504.4239493042169,
           "rank": null,
           "valid_from": null,
-          "valid_to": "2026-12-08",
+          "valid_to": "2026-12-09",
           "source": "uefa_official_results",
-          "matches": 5,
+          "matches": 6,
           "team_id": "52682"
         },
         "away": {
           "club": "Bayern München",
           "country": null,
-          "elo": 1630.8973143286341,
+          "elo": 1607.1894595450121,
           "rank": null,
           "valid_from": null,
-          "valid_to": "2026-12-08",
+          "valid_to": "2026-12-09",
           "source": "uefa_official_results",
-          "matches": 19,
+          "matches": 20,
           "team_id": "50037"
         },
-        "adjusted_elo_difference": -59.283787082012395,
+        "adjusted_elo_difference": -37.765510240795265,
         "basis": "clubelo_with_point_in_time_uefa_fallback"
       },
       "expected_goals_90m": {
-        "home": 1.5113894264590506,
-        "away": 2.1261105735409496
+        "home": 1.6395639078853383,
+        "away": 2.0377088193873893
       },
       "expected_goals_basis": {
         "method": "official_uefa_recent_totals_bayesian_shrinkage",
-        "expected_total_goals": 3.6375,
+        "expected_total_goals": 3.6772727272727277,
         "team_histories_used": [
           {
             "side": "home",
             "team_id": "52682",
-            "matches": 5,
-            "shrunk_total_goals": 3.325,
-            "raw_average_total_goals": 4.0
+            "matches": 6,
+            "shrunk_total_goals": 3.2045454545454546,
+            "raw_average_total_goals": 3.6666666666666665
           },
           {
             "side": "away",
             "team_id": "50037",
             "matches": 10,
-            "shrunk_total_goals": 3.95,
-            "raw_average_total_goals": 4.6
+            "shrunk_total_goals": 4.15,
+            "raw_average_total_goals": 4.9
           }
         ],
         "prior_total_goals": 2.65,
@@ -10229,25 +9368,25 @@
         "recent_match_limit": 10
       },
       "probabilities_90m": {
-        "home_win": 0.2733970501322329,
-        "draw": 0.2086447046216011,
-        "away_win": 0.5179582452461657
+        "home_win": 0.3141779099115254,
+        "draw": 0.21284370315581333,
+        "away_win": 0.47297838693266125
       },
       "uncertainty_90m": {
         "method": "recalculate over adjusted Elo difference +/- configured band",
         "elo_points_plus_minus": 75.0,
         "intervals": {
           "home_win": {
-            "low": 0.15799906355501328,
-            "high": 0.4243995289539726
+            "low": 0.18623701832864353,
+            "high": 0.47182790345030345
           },
           "draw": {
-            "low": 0.17587292950527184,
-            "high": 0.21809199016853303
+            "low": 0.1853250076510193,
+            "high": 0.2167868058469144
           },
           "away_win": {
-            "low": 0.3581934427014197,
-            "high": 0.6661280069397149
+            "low": 0.31521984322156416,
+            "high": 0.6284379740203372
           }
         }
       },
@@ -10256,31 +9395,31 @@
           "score": "1-2",
           "home_goals": 1,
           "away_goals": 2,
-          "probability": 0.08990388668596153
+          "probability": 0.08609307005029421
         },
         {
           "score": "1-1",
           "home_goals": 1,
           "away_goals": 1,
-          "probability": 0.08457122390979914
+          "probability": 0.0844998747919018
         },
         {
           "score": "2-2",
           "home_goals": 2,
           "away_goals": 2,
-          "probability": 0.06793989186736743
+          "probability": 0.07057754518675327
         },
         {
           "score": "2-1",
           "home_goals": 2,
           "away_goals": 1,
-          "probability": 0.06391002679998561
+          "probability": 0.06927147246481616
         },
         {
           "score": "1-3",
           "home_goals": 1,
           "away_goals": 3,
-          "probability": 0.06371520136181674
+          "probability": 0.058477536043206955
         }
       ],
       "qualification": null,
@@ -10305,7 +9444,7 @@
           "elo": 1563.4766253779626,
           "rank": null,
           "valid_from": null,
-          "valid_to": "2026-12-08",
+          "valid_to": "2026-12-09",
           "source": "uefa_official_results",
           "matches": 17,
           "team_id": "52265"
@@ -10316,7 +9455,7 @@
           "elo": 1645.5304193216348,
           "rank": null,
           "valid_from": null,
-          "valid_to": "2026-12-08",
+          "valid_to": "2026-12-09",
           "source": "uefa_official_results",
           "matches": 20,
           "team_id": "52280"
@@ -10425,12 +9564,12 @@
         "home": {
           "club": "Leipzig",
           "country": null,
-          "elo": 1484.2878609028369,
+          "elo": 1486.4774388452417,
           "rank": null,
           "valid_from": null,
-          "valid_to": "2026-12-08",
+          "valid_to": "2026-12-09",
           "source": "uefa_official_results",
-          "matches": 5,
+          "matches": 6,
           "team_id": "2603790"
         },
         "away": {
@@ -10439,28 +9578,28 @@
           "elo": 1538.7892389295666,
           "rank": null,
           "valid_from": null,
-          "valid_to": "2026-12-08",
+          "valid_to": "2026-12-09",
           "source": "uefa_official_results",
           "matches": 25,
           "team_id": "52707"
         },
-        "adjusted_elo_difference": 10.498621973270247,
+        "adjusted_elo_difference": 12.688199915675114,
         "basis": "clubelo_with_point_in_time_uefa_fallback"
       },
       "expected_goals_90m": {
-        "home": 1.5302885333334648,
-        "away": 1.4405447999998684
+        "home": 1.5084264639917895,
+        "away": 1.4021795966142712
       },
       "expected_goals_basis": {
         "method": "official_uefa_recent_totals_bayesian_shrinkage",
-        "expected_total_goals": 2.970833333333333,
+        "expected_total_goals": 2.9106060606060606,
         "team_histories_used": [
           {
             "side": "home",
             "team_id": "2603790",
-            "matches": 5,
-            "shrunk_total_goals": 3.325,
-            "raw_average_total_goals": 4.0
+            "matches": 6,
+            "shrunk_total_goals": 3.2045454545454546,
+            "raw_average_total_goals": 3.6666666666666665
           },
           {
             "side": "away",
@@ -10475,25 +9614,25 @@
         "recent_match_limit": 10
       },
       "probabilities_90m": {
-        "home_win": 0.39777020880083724,
-        "draw": 0.24409135187385966,
-        "away_win": 0.3581384393253032
+        "home_win": 0.400245455562281,
+        "draw": 0.24685327035804075,
+        "away_win": 0.3529012740796781
       },
       "uncertainty_90m": {
         "method": "recalculate over adjusted Elo difference +/- configured band",
         "elo_points_plus_minus": 75.0,
         "intervals": {
           "home_win": {
-            "low": 0.2636444572784308,
-            "high": 0.5412931241841403
+            "low": 0.2669588185105036,
+            "high": 0.5420911873951249
           },
           "draw": {
-            "low": 0.22770758909518082,
-            "high": 0.24433696994131637
+            "low": 0.23001779977403702,
+            "high": 0.24722532103425146
           },
           "away_win": {
-            "low": 0.23099928672067896,
-            "high": 0.5017358696619577
+            "low": 0.22789101283083835,
+            "high": 0.49478664833447217
           }
         }
       },
@@ -10502,31 +9641,31 @@
           "score": "1-1",
           "home_goals": 1,
           "away_goals": 1,
-          "probability": 0.113001451591584
+          "probability": 0.11515107930498585
         },
         {
           "score": "2-1",
           "home_goals": 2,
           "away_goals": 1,
-          "probability": 0.08646241281031883
-        },
-        {
-          "score": "1-2",
-          "home_goals": 1,
-          "away_goals": 2,
-          "probability": 0.08139182674134661
+          "probability": 0.08684846769042896
         },
         {
           "score": "1-0",
           "home_goals": 1,
           "away_goals": 0,
-          "probability": 0.07844355246125935
+          "probability": 0.08212291748006587
+        },
+        {
+          "score": "1-2",
+          "home_goals": 1,
+          "away_goals": 2,
+          "probability": 0.08073124696478148
         },
         {
           "score": "0-1",
           "home_goals": 0,
           "away_goals": 1,
-          "probability": 0.07384323225988645
+          "probability": 0.07633854354441545
         }
       ],
       "qualification": null,
@@ -10551,7 +9690,7 @@
           "elo": 1553.400948199154,
           "rank": null,
           "valid_from": null,
-          "valid_to": "2026-12-08",
+          "valid_to": "2026-12-09",
           "source": "uefa_official_results",
           "matches": 5,
           "team_id": "79946"
@@ -10559,20 +9698,20 @@
         "away": {
           "club": "Paris",
           "country": null,
-          "elo": 1658.750682055604,
+          "elo": 1659.468285410001,
           "rank": null,
           "valid_from": null,
-          "valid_to": "2026-12-08",
+          "valid_to": "2026-12-09",
           "source": "uefa_official_results",
-          "matches": 22,
+          "matches": 23,
           "team_id": "52747"
         },
-        "adjusted_elo_difference": -40.34973385645003,
+        "adjusted_elo_difference": -41.06733721084697,
         "basis": "clubelo_with_point_in_time_uefa_fallback"
       },
       "expected_goals_90m": {
-        "home": 1.7411299326716134,
-        "away": 2.1963700673283864
+        "home": 1.737118939013482,
+        "away": 2.200381060986518
       },
       "expected_goals_basis": {
         "method": "official_uefa_recent_totals_bayesian_shrinkage",
@@ -10598,25 +9737,25 @@
         "recent_match_limit": 10
       },
       "probabilities_90m": {
-        "home_win": 0.31009743645611854,
-        "draw": 0.20410463950595698,
-        "away_win": 0.48579792403792466
+        "home_win": 0.308653287307701,
+        "draw": 0.2039394005068401,
+        "away_win": 0.48740731218545885
       },
       "uncertainty_90m": {
         "method": "recalculate over adjusted Elo difference +/- configured band",
         "elo_points_plus_minus": 75.0,
         "intervals": {
           "home_win": {
-            "low": 0.17974838606673724,
-            "high": 0.4730019738040055
+            "low": 0.17872283237698966,
+            "high": 0.4713896799098538
           },
           "draw": {
-            "low": 0.17480453608423857,
-            "high": 0.20877023177373155
+            "low": 0.17443653795041092,
+            "high": 0.20875673630136427
           },
           "away_win": {
-            "low": 0.3216780951097159,
-            "high": 0.6454470778490242
+            "low": 0.3231497473436271,
+            "high": 0.6468406296725994
           }
         }
       },
@@ -10625,31 +9764,31 @@
           "score": "1-2",
           "home_goals": 1,
           "away_goals": 2,
-          "probability": 0.08188175762717596
+          "probability": 0.0819917984756274
         },
         {
           "score": "1-1",
           "home_goals": 1,
           "away_goals": 1,
-          "probability": 0.07456098482235742
+          "probability": 0.07452509015767225
         },
         {
           "score": "2-2",
           "home_goals": 2,
           "away_goals": 2,
-          "probability": 0.07128338957221912
+          "probability": 0.07121475298789455
         },
         {
           "score": "2-1",
           "home_goals": 2,
           "away_goals": 1,
-          "probability": 0.06491018124184016
+          "probability": 0.06472947277228985
         },
         {
           "score": "1-3",
           "home_goals": 1,
           "away_goals": 3,
-          "probability": 0.059947547170855695
+          "probability": 0.060137733507331266
         }
       ],
       "qualification": null,
@@ -10674,7 +9813,7 @@
           "elo": 1443.7550274341081,
           "rank": null,
           "valid_from": null,
-          "valid_to": "2026-12-08",
+          "valid_to": "2026-12-09",
           "source": "uefa_official_results",
           "matches": 5,
           "team_id": "52277"
@@ -10682,20 +9821,20 @@
         "away": {
           "club": "Man City",
           "country": null,
-          "elo": 1540.7478410597082,
+          "elo": 1534.1257864076204,
           "rank": null,
           "valid_from": null,
-          "valid_to": "2026-12-08",
+          "valid_to": "2026-12-09",
           "source": "uefa_official_results",
-          "matches": 15,
+          "matches": 16,
           "team_id": "52919"
         },
-        "adjusted_elo_difference": -31.992813625600093,
+        "adjusted_elo_difference": -25.37075897351224,
         "basis": "clubelo_with_point_in_time_uefa_fallback"
       },
       "expected_goals_90m": {
-        "home": 1.6214737522729854,
-        "away": 1.949359581060348
+        "home": 1.6552715825073214,
+        "away": 1.9155617508260119
       },
       "expected_goals_basis": {
         "method": "official_uefa_recent_totals_bayesian_shrinkage",
@@ -10721,25 +9860,25 @@
         "recent_match_limit": 10
       },
       "probabilities_90m": {
-        "home_win": 0.3248387566087541,
-        "draw": 0.21755019670858058,
-        "away_win": 0.45761104668266533
+        "home_win": 0.3379379089814053,
+        "draw": 0.21857829983306906,
+        "away_win": 0.4434837911855256
       },
       "uncertainty_90m": {
         "method": "recalculate over adjusted Elo difference +/- configured band",
         "elo_points_plus_minus": 75.0,
         "intervals": {
           "home_win": {
-            "low": 0.1955776599900529,
-            "high": 0.4811038574541805
+            "low": 0.20536262485368073,
+            "high": 0.49518562176330483
           },
           "draw": {
-            "low": 0.19215322136243662,
-            "high": 0.22032759768388496
+            "low": 0.19521191246768604,
+            "high": 0.22031584603421697
           },
           "away_win": {
-            "low": 0.3035547557970798,
-            "high": 0.6122691186475105
+            "low": 0.2910897138066804,
+            "high": 0.5994254626786333
           }
         }
       },
@@ -10748,31 +9887,31 @@
           "score": "1-1",
           "home_goals": 1,
           "away_goals": 1,
-          "probability": 0.08892257319039487
+          "probability": 0.08920213345168303
         },
         {
           "score": "1-2",
           "home_goals": 1,
           "away_goals": 2,
-          "probability": 0.08667103501061811
+          "probability": 0.08543609746606078
         },
         {
           "score": "2-1",
           "home_goals": 2,
           "away_goals": 1,
-          "probability": 0.07209280920639938
+          "probability": 0.07382687830079832
         },
         {
           "score": "2-2",
           "home_goals": 2,
           "away_goals": 2,
-          "probability": 0.07026740417602513
+          "probability": 0.07070997212794808
         },
         {
           "score": "1-3",
           "home_goals": 1,
           "away_goals": 3,
-          "probability": 0.05631767083278843
+          "probability": 0.054552706815276394
         }
       ],
       "qualification": null,
@@ -10794,12 +9933,12 @@
         "home": {
           "club": "Viking",
           "country": null,
-          "elo": 1517.8784047381264,
+          "elo": 1523.8482249872409,
           "rank": null,
           "valid_from": null,
-          "valid_to": "2026-12-08",
+          "valid_to": "2026-12-09",
           "source": "uefa_official_results",
-          "matches": 11,
+          "matches": 12,
           "team_id": "52319"
         },
         "away": {
@@ -10808,28 +9947,28 @@
           "elo": 1472.788148727517,
           "rank": null,
           "valid_from": null,
-          "valid_to": "2026-12-08",
+          "valid_to": "2026-12-09",
           "source": "uefa_official_results",
           "matches": 13,
           "team_id": "50062"
         },
-        "adjusted_elo_difference": 110.09025601060944,
+        "adjusted_elo_difference": 116.06007625972393,
         "basis": "clubelo_with_point_in_time_uefa_fallback"
       },
       "expected_goals_90m": {
-        "home": 2.1886717470525174,
-        "away": 1.1613282529474827
+        "home": 2.1484988835204812,
+        "away": 1.1015011164795188
       },
       "expected_goals_basis": {
         "method": "official_uefa_recent_totals_bayesian_shrinkage",
-        "expected_total_goals": 3.35,
+        "expected_total_goals": 3.25,
         "team_histories_used": [
           {
             "side": "home",
             "team_id": "52319",
             "matches": 10,
-            "shrunk_total_goals": 3.75,
-            "raw_average_total_goals": 4.3
+            "shrunk_total_goals": 3.55,
+            "raw_average_total_goals": 4.0
           },
           {
             "side": "away",
@@ -10844,25 +9983,25 @@
         "recent_match_limit": 10
       },
       "probabilities_90m": {
-        "home_win": 0.6070597856030714,
-        "draw": 0.19975431346896297,
-        "away_win": 0.19318590092796575
+        "home_win": 0.6126158071779431,
+        "draw": 0.20143090387237633,
+        "away_win": 0.18595328894968088
       },
       "uncertainty_90m": {
         "method": "recalculate over adjusted Elo difference +/- configured band",
         "elo_points_plus_minus": 75.0,
         "intervals": {
           "home_win": {
-            "low": 0.45770948178504955,
-            "high": 0.7301275269016652
+            "low": 0.46668971718645585,
+            "high": 0.731905900072863
           },
           "draw": {
-            "low": 0.16119334613776354,
-            "high": 0.2251057043347415
+            "low": 0.16297169428789784,
+            "high": 0.22794332737016024
           },
           "away_win": {
-            "low": 0.10867912696057132,
-            "high": 0.31718481388020897
+            "low": 0.10512240563923919,
+            "high": 0.305366955443384
           }
         }
       },
@@ -10871,31 +10010,31 @@
           "score": "2-1",
           "home_goals": 2,
           "away_goals": 1,
-          "probability": 0.09759059550471912
+          "probability": 0.09857688578977954
         },
         {
           "score": "1-1",
           "home_goals": 1,
           "away_goals": 1,
-          "probability": 0.0891779186496507
+          "probability": 0.09176349733843352
         },
         {
           "score": "2-0",
           "home_goals": 2,
           "away_goals": 0,
-          "probability": 0.08403360140169804
+          "probability": 0.0894932236699303
         },
         {
           "score": "1-0",
           "home_goals": 1,
           "away_goals": 0,
-          "probability": 0.07678958849344679
+          "probability": 0.08330767528562898
         },
         {
           "score": "3-1",
           "home_goals": 3,
           "away_goals": 1,
-          "probability": 0.07119792638640303
+          "probability": 0.07059744302008912
         }
       ],
       "qualification": null,
@@ -10920,7 +10059,7 @@
           "elo": 1498.3644558659767,
           "rank": null,
           "valid_from": null,
-          "valid_to": "2026-12-08",
+          "valid_to": "2026-12-09",
           "source": "uefa_official_results",
           "matches": 17,
           "team_id": "2610"
@@ -10931,7 +10070,7 @@
           "elo": 1512.6834460889615,
           "rank": null,
           "valid_from": null,
-          "valid_to": "2026-12-08",
+          "valid_to": "2026-12-09",
           "source": "uefa_official_results",
           "matches": 5,
           "team_id": "2600431"
@@ -11043,7 +10182,7 @@
           "elo": 1511.2591990529986,
           "rank": null,
           "valid_from": null,
-          "valid_to": "2026-12-08",
+          "valid_to": "2026-12-09",
           "source": "uefa_official_results",
           "matches": 5,
           "team_id": "50123"
@@ -11054,7 +10193,7 @@
           "elo": 1528.832589356557,
           "rank": null,
           "valid_from": null,
-          "valid_to": "2026-12-08",
+          "valid_to": "2026-12-09",
           "source": "uefa_official_results",
           "matches": 21,
           "team_id": "64388"
@@ -11166,7 +10305,7 @@
           "elo": 1626.7064300646177,
           "rank": null,
           "valid_from": null,
-          "valid_to": "2026-12-08",
+          "valid_to": "2026-12-09",
           "source": "uefa_official_results",
           "matches": 31,
           "team_id": "52298"
@@ -11177,7 +10316,7 @@
           "elo": 1574.9753857486105,
           "rank": null,
           "valid_from": null,
-          "valid_to": "2026-12-08",
+          "valid_to": "2026-12-09",
           "source": "uefa_official_results",
           "matches": 15,
           "team_id": "50139"
@@ -11289,7 +10428,7 @@
           "elo": 1446.5249886845368,
           "rank": null,
           "valid_from": null,
-          "valid_to": "2026-12-08",
+          "valid_to": "2026-12-09",
           "source": "uefa_official_results",
           "matches": 19,
           "team_id": "50111"
@@ -11300,7 +10439,7 @@
           "elo": 1516.8462839383837,
           "rank": null,
           "valid_from": null,
-          "valid_to": "2026-12-08",
+          "valid_to": "2026-12-09",
           "source": "uefa_official_results",
           "matches": 7,
           "team_id": "52953"
@@ -11412,7 +10551,7 @@
           "elo": 1537.398601945686,
           "rank": null,
           "valid_from": null,
-          "valid_to": "2026-12-08",
+          "valid_to": "2026-12-09",
           "source": "uefa_official_results",
           "matches": 23,
           "team_id": "2600277"
@@ -11423,7 +10562,7 @@
           "elo": 1547.340578604626,
           "rank": null,
           "valid_from": null,
-          "valid_to": "2026-12-08",
+          "valid_to": "2026-12-09",
           "source": "uefa_official_results",
           "matches": 19,
           "team_id": "5312"
@@ -11535,7 +10674,7 @@
           "elo": 1558.8421321212859,
           "rank": null,
           "valid_from": null,
-          "valid_to": "2026-12-08",
+          "valid_to": "2026-12-09",
           "source": "uefa_official_results",
           "matches": 17,
           "team_id": "50157"
@@ -11546,7 +10685,7 @@
           "elo": 1518.2119564451643,
           "rank": null,
           "valid_from": null,
-          "valid_to": "2026-12-08",
+          "valid_to": "2026-12-09",
           "source": "uefa_official_results",
           "matches": 15,
           "team_id": "64125"
@@ -11658,7 +10797,7 @@
           "elo": 1502.2513880482472,
           "rank": null,
           "valid_from": null,
-          "valid_to": "2026-12-08",
+          "valid_to": "2026-12-09",
           "source": "uefa_official_results",
           "matches": 9,
           "team_id": "52330"
@@ -11669,7 +10808,7 @@
           "elo": 1581.228782196862,
           "rank": null,
           "valid_from": null,
-          "valid_to": "2026-12-08",
+          "valid_to": "2026-12-09",
           "source": "uefa_official_results",
           "matches": 25,
           "team_id": "50147"
@@ -11781,7 +10920,7 @@
           "elo": 1458.0158106131046,
           "rank": null,
           "valid_from": null,
-          "valid_to": "2026-12-08",
+          "valid_to": "2026-12-09",
           "source": "uefa_official_results",
           "matches": 7,
           "team_id": "52314"
@@ -11792,7 +10931,7 @@
           "elo": 1564.6659822700494,
           "rank": null,
           "valid_from": null,
-          "valid_to": "2026-12-08",
+          "valid_to": "2026-12-09",
           "source": "uefa_official_results",
           "matches": 5,
           "team_id": "2601124"
@@ -11904,7 +11043,7 @@
           "elo": 1432.8277021716324,
           "rank": null,
           "valid_from": null,
-          "valid_to": "2026-12-08",
+          "valid_to": "2026-12-09",
           "source": "uefa_official_results",
           "matches": 17,
           "team_id": "2610304"
@@ -11915,7 +11054,7 @@
           "elo": 1518.139299047512,
           "rank": null,
           "valid_from": null,
-          "valid_to": "2026-12-08",
+          "valid_to": "2026-12-09",
           "source": "uefa_official_results",
           "matches": 29,
           "team_id": "59030"
@@ -12027,7 +11166,7 @@
           "elo": 1564.7709464981126,
           "rank": null,
           "valid_from": null,
-          "valid_to": "2026-12-08",
+          "valid_to": "2026-12-09",
           "source": "uefa_official_results",
           "matches": 17,
           "team_id": "50109"
@@ -12038,7 +11177,7 @@
           "elo": 1493.1704405072692,
           "rank": null,
           "valid_from": null,
-          "valid_to": "2026-12-08",
+          "valid_to": "2026-12-09",
           "source": "uefa_official_results",
           "matches": 21,
           "team_id": "50030"
@@ -12150,7 +11289,7 @@
           "elo": 1592.2985601567532,
           "rank": null,
           "valid_from": null,
-          "valid_to": "2026-12-08",
+          "valid_to": "2026-12-09",
           "source": "uefa_official_results",
           "matches": 23,
           "team_id": "52327"
@@ -12161,7 +11300,7 @@
           "elo": 1500.816772583237,
           "rank": null,
           "valid_from": null,
-          "valid_to": "2026-12-08",
+          "valid_to": "2026-12-09",
           "source": "uefa_official_results",
           "matches": 21,
           "team_id": "50164"
@@ -12273,7 +11412,7 @@
           "elo": 1482.9396372364806,
           "rank": null,
           "valid_from": null,
-          "valid_to": "2026-12-08",
+          "valid_to": "2026-12-09",
           "source": "uefa_official_results",
           "matches": 19,
           "team_id": "50050"
@@ -12284,7 +11423,7 @@
           "elo": 1470.4640803479235,
           "rank": null,
           "valid_from": null,
-          "valid_to": "2026-12-08",
+          "valid_to": "2026-12-09",
           "source": "uefa_official_results",
           "matches": 13,
           "team_id": "52748"
@@ -12396,7 +11535,7 @@
           "elo": 1498.7476613824213,
           "rank": null,
           "valid_from": null,
-          "valid_to": "2026-12-08",
+          "valid_to": "2026-12-09",
           "source": "uefa_official_results",
           "matches": 5,
           "team_id": "55031"
@@ -12407,7 +11546,7 @@
           "elo": 1514.0159518932267,
           "rank": null,
           "valid_from": null,
-          "valid_to": "2026-12-08",
+          "valid_to": "2026-12-09",
           "source": "uefa_official_results",
           "matches": 25,
           "team_id": "50077"
@@ -12519,7 +11658,7 @@
           "elo": 1581.8362041495825,
           "rank": null,
           "valid_from": null,
-          "valid_to": "2026-12-08",
+          "valid_to": "2026-12-09",
           "source": "uefa_official_results",
           "matches": 17,
           "team_id": "50074"
@@ -12530,7 +11669,7 @@
           "elo": 1506.1832468360362,
           "rank": null,
           "valid_from": null,
-          "valid_to": "2026-12-08",
+          "valid_to": "2026-12-09",
           "source": "uefa_official_results",
           "matches": 5,
           "team_id": "53360"
@@ -12642,7 +11781,7 @@
           "elo": 1528.8631686706376,
           "rank": null,
           "valid_from": null,
-          "valid_to": "2026-12-08",
+          "valid_to": "2026-12-09",
           "source": "uefa_official_results",
           "matches": 27,
           "team_id": "64227"
@@ -12653,7 +11792,7 @@
           "elo": 1485.3809657416111,
           "rank": null,
           "valid_from": null,
-          "valid_to": "2026-12-08",
+          "valid_to": "2026-12-09",
           "source": "uefa_official_results",
           "matches": 5,
           "team_id": "2603107"
@@ -12765,7 +11904,7 @@
           "elo": 1588.5035317040602,
           "rank": null,
           "valid_from": null,
-          "valid_to": "2026-12-08",
+          "valid_to": "2026-12-09",
           "source": "uefa_official_results",
           "matches": 22,
           "team_id": "52916"
@@ -12776,7 +11915,7 @@
           "elo": 1506.8093796438254,
           "rank": null,
           "valid_from": null,
-          "valid_to": "2026-12-08",
+          "valid_to": "2026-12-09",
           "source": "uefa_official_results",
           "matches": 21,
           "team_id": "50033"
@@ -12888,7 +12027,7 @@
           "elo": 1475.7836730125505,
           "rank": null,
           "valid_from": null,
-          "valid_to": "2026-12-08",
+          "valid_to": "2026-12-09",
           "source": "uefa_official_results",
           "matches": 15,
           "team_id": "59340"
@@ -12899,7 +12038,7 @@
           "elo": 1494.27509633934,
           "rank": null,
           "valid_from": null,
-          "valid_to": "2026-12-08",
+          "valid_to": "2026-12-09",
           "source": "uefa_official_results",
           "matches": 19,
           "team_id": "53043"
@@ -13011,7 +12150,7 @@
           "elo": 1522.9495983768265,
           "rank": null,
           "valid_from": null,
-          "valid_to": "2026-12-08",
+          "valid_to": "2026-12-09",
           "source": "uefa_official_results",
           "matches": 21,
           "team_id": "50044"
@@ -13022,7 +12161,7 @@
           "elo": 1502.6382409544767,
           "rank": null,
           "valid_from": null,
-          "valid_to": "2026-12-08",
+          "valid_to": "2026-12-09",
           "source": "uefa_official_results",
           "matches": 5,
           "team_id": "50058"
@@ -13131,35 +12270,35 @@
         "home": {
           "club": "Paris",
           "country": null,
-          "elo": 1658.750682055604,
+          "elo": 1659.468285410001,
           "rank": null,
           "valid_from": null,
-          "valid_to": "2026-12-08",
+          "valid_to": "2026-12-09",
           "source": "uefa_official_results",
-          "matches": 22,
+          "matches": 23,
           "team_id": "52747"
         },
         "away": {
           "club": "Galatasaray",
           "country": null,
-          "elo": 1505.2555123312795,
+          "elo": 1507.4267268311025,
           "rank": null,
           "valid_from": null,
-          "valid_to": "2026-12-08",
+          "valid_to": "2026-12-09",
           "source": "uefa_official_results",
-          "matches": 17,
+          "matches": 18,
           "team_id": "50067"
         },
-        "adjusted_elo_difference": 218.49516972432457,
+        "adjusted_elo_difference": 217.0415585788985,
         "basis": "clubelo_with_point_in_time_uefa_fallback"
       },
       "expected_goals_90m": {
-        "home": 2.7901271787413373,
-        "away": 0.7932061545919962
+        "home": 2.8885730178955757,
+        "away": 0.828093648771091
       },
       "expected_goals_basis": {
         "method": "official_uefa_recent_totals_bayesian_shrinkage",
-        "expected_total_goals": 3.5833333333333335,
+        "expected_total_goals": 3.716666666666667,
         "team_histories_used": [
           {
             "side": "home",
@@ -13172,8 +12311,8 @@
             "side": "away",
             "team_id": "50067",
             "matches": 10,
-            "shrunk_total_goals": 3.216666666666667,
-            "raw_average_total_goals": 3.5
+            "shrunk_total_goals": 3.4833333333333334,
+            "raw_average_total_goals": 3.9
           }
         ],
         "prior_total_goals": 2.65,
@@ -13181,25 +12320,25 @@
         "recent_match_limit": 10
       },
       "probabilities_90m": {
-        "home_win": 0.7877752196220253,
-        "draw": 0.13294402461288768,
-        "away_win": 0.0792807557650869
+        "home_win": 0.7936871984164662,
+        "draw": 0.12805163237538902,
+        "away_win": 0.07826116920814492
       },
       "uncertainty_90m": {
         "method": "recalculate over adjusted Elo difference +/- configured band",
         "elo_points_plus_minus": 75.0,
         "intervals": {
           "home_win": {
-            "low": 0.6792666477841531,
-            "high": 0.859674936139166
+            "low": 0.6838414669757589,
+            "high": 0.8657540322521211
           },
           "draw": {
-            "low": 0.09870460996634249,
-            "high": 0.17316493193297225
+            "low": 0.09373332098427849,
+            "high": 0.16865732502503678
           },
           "away_win": {
-            "low": 0.04162045389449147,
-            "high": 0.14756842028287476
+            "low": 0.04051264676360053,
+            "high": 0.14750120799920446
           }
         }
       },
@@ -13208,31 +12347,31 @@
           "score": "2-0",
           "home_goals": 2,
           "away_goals": 0,
-          "probability": 0.10815961241618899
+          "probability": 0.10146152926081903
         },
         {
           "score": "3-0",
           "home_goals": 3,
           "away_goals": 0,
-          "probability": 0.1005930247481793
+          "probability": 0.09769301192574144
         },
         {
           "score": "2-1",
           "home_goals": 2,
           "away_goals": 1,
-          "probability": 0.08579287024680597
+          "probability": 0.08401964797548646
         },
         {
           "score": "3-1",
           "home_goals": 3,
           "away_goals": 1,
-          "probability": 0.0797910063392808
+          "probability": 0.08089896270502496
         },
         {
-          "score": "1-0",
-          "home_goals": 1,
+          "score": "4-0",
+          "home_goals": 4,
           "away_goals": 0,
-          "probability": 0.07753023822016687
+          "probability": 0.07054834957141184
         }
       ],
       "qualification": null,
@@ -13254,12 +12393,12 @@
         "home": {
           "club": "Bayern München",
           "country": null,
-          "elo": 1630.8973143286341,
+          "elo": 1607.1894595450121,
           "rank": null,
           "valid_from": null,
-          "valid_to": "2026-12-08",
+          "valid_to": "2026-12-09",
           "source": "uefa_official_results",
-          "matches": 19,
+          "matches": 20,
           "team_id": "50037"
         },
         "away": {
@@ -13268,28 +12407,28 @@
           "elo": 1563.4766253779626,
           "rank": null,
           "valid_from": null,
-          "valid_to": "2026-12-08",
+          "valid_to": "2026-12-09",
           "source": "uefa_official_results",
           "matches": 17,
           "team_id": "52265"
         },
-        "adjusted_elo_difference": 132.42068895067155,
+        "adjusted_elo_difference": 108.71283416704955,
         "basis": "clubelo_with_point_in_time_uefa_fallback"
       },
       "expected_goals_90m": {
-        "home": 2.375101794578896,
-        "away": 1.1082315387544375
+        "home": 2.3346736371724055,
+        "away": 1.248659696160928
       },
       "expected_goals_basis": {
         "method": "official_uefa_recent_totals_bayesian_shrinkage",
-        "expected_total_goals": 3.4833333333333334,
+        "expected_total_goals": 3.5833333333333335,
         "team_histories_used": [
           {
             "side": "home",
             "team_id": "50037",
             "matches": 10,
-            "shrunk_total_goals": 3.95,
-            "raw_average_total_goals": 4.6
+            "shrunk_total_goals": 4.15,
+            "raw_average_total_goals": 4.9
           },
           {
             "side": "away",
@@ -13304,25 +12443,25 @@
         "recent_match_limit": 10
       },
       "probabilities_90m": {
-        "home_win": 0.6546394762718639,
-        "draw": 0.18311842169127085,
-        "away_win": 0.16224210203686515
+        "home_win": 0.6161721497783725,
+        "draw": 0.19085540303519175,
+        "away_win": 0.19297244718643564
       },
       "uncertainty_90m": {
         "method": "recalculate over adjusted Elo difference +/- configured band",
         "elo_points_plus_minus": 75.0,
         "intervals": {
           "home_win": {
-            "low": 0.5085500793728186,
-            "high": 0.7682075156802339
+            "low": 0.4616298129533,
+            "high": 0.742309261110046
           },
           "draw": {
-            "low": 0.14314590168465158,
-            "high": 0.21475293359237702
+            "low": 0.15136030555364266,
+            "high": 0.21681247182796837
           },
           "away_win": {
-            "low": 0.08864658263511443,
-            "high": 0.2766969870348045
+            "low": 0.10633043333631131,
+            "high": 0.32155771521873155
           }
         }
       },
@@ -13331,31 +12470,31 @@
           "score": "2-1",
           "home_goals": 2,
           "away_goals": 1,
-          "probability": 0.09598195140376886
-        },
-        {
-          "score": "2-0",
-          "home_goals": 2,
-          "away_goals": 0,
-          "probability": 0.08660821141369501
+          "probability": 0.09454950004960487
         },
         {
           "score": "1-1",
           "home_goals": 1,
           "away_goals": 1,
-          "probability": 0.08082344228179611
+          "probability": 0.08099590327675661
+        },
+        {
+          "score": "2-0",
+          "home_goals": 2,
+          "away_goals": 0,
+          "probability": 0.07572079113332675
         },
         {
           "score": "3-1",
           "home_goals": 3,
           "away_goals": 1,
-          "probability": 0.07598896834209191
+          "probability": 0.07358074172454784
         },
         {
           "score": "1-0",
           "home_goals": 1,
           "away_goals": 0,
-          "probability": 0.07293010481603429
+          "probability": 0.06486627503537026
         }
       ],
       "qualification": null,
@@ -13380,7 +12519,7 @@
           "elo": 1578.0776265590885,
           "rank": null,
           "valid_from": null,
-          "valid_to": "2026-12-08",
+          "valid_to": "2026-12-09",
           "source": "uefa_official_results",
           "matches": 17,
           "team_id": "7889"
@@ -13391,7 +12530,7 @@
           "elo": 1443.7550274341081,
           "rank": null,
           "valid_from": null,
-          "valid_to": "2026-12-08",
+          "valid_to": "2026-12-09",
           "source": "uefa_official_results",
           "matches": 5,
           "team_id": "52277"
@@ -13500,35 +12639,35 @@
         "home": {
           "club": "Man City",
           "country": null,
-          "elo": 1540.7478410597082,
+          "elo": 1534.1257864076204,
           "rank": null,
           "valid_from": null,
-          "valid_to": "2026-12-08",
+          "valid_to": "2026-12-09",
           "source": "uefa_official_results",
-          "matches": 15,
+          "matches": 16,
           "team_id": "52919"
         },
         "away": {
           "club": "Sporting CP",
           "country": null,
-          "elo": 1555.0423973588502,
+          "elo": 1556.337403527335,
           "rank": null,
           "valid_from": null,
-          "valid_to": "2026-12-08",
+          "valid_to": "2026-12-09",
           "source": "uefa_official_results",
-          "matches": 17,
+          "matches": 18,
           "team_id": "50149"
         },
-        "adjusted_elo_difference": 50.70544370085804,
+        "adjusted_elo_difference": 42.788382880285326,
         "basis": "clubelo_with_point_in_time_uefa_fallback"
       },
       "expected_goals_90m": {
-        "home": 1.7650766870244763,
-        "away": 1.3182566463088567
+        "home": 1.6370316450622775,
+        "away": 1.279635021604389
       },
       "expected_goals_basis": {
         "method": "official_uefa_recent_totals_bayesian_shrinkage",
-        "expected_total_goals": 3.083333333333333,
+        "expected_total_goals": 2.9166666666666665,
         "team_histories_used": [
           {
             "side": "home",
@@ -13541,8 +12680,8 @@
             "side": "away",
             "team_id": "50149",
             "matches": 10,
-            "shrunk_total_goals": 2.75,
-            "raw_average_total_goals": 2.8
+            "shrunk_total_goals": 2.4166666666666665,
+            "raw_average_total_goals": 2.3
           }
         ],
         "prior_total_goals": 2.65,
@@ -13550,25 +12689,25 @@
         "recent_match_limit": 10
       },
       "probabilities_90m": {
-        "home_win": 0.4798313623738456,
-        "draw": 0.23298231426670837,
-        "away_win": 0.2871863233594461
+        "home_win": 0.4578763160264817,
+        "draw": 0.24262483745095328,
+        "away_win": 0.2994988465225651
       },
       "uncertainty_90m": {
         "method": "recalculate over adjusted Elo difference +/- configured band",
         "elo_points_plus_minus": 75.0,
         "intervals": {
           "home_win": {
-            "low": 0.3344344810936347,
-            "high": 0.6199361884058807
+            "low": 0.31788583900306455,
+            "high": 0.5959849601450731
           },
           "draw": {
-            "low": 0.20493290910206116,
-            "high": 0.23923534431538918
+            "low": 0.2173862044774343,
+            "high": 0.2469319678465035
           },
           "away_win": {
-            "low": 0.17513090249205823,
-            "high": 0.42778565032224214
+            "low": 0.1866288353774928,
+            "high": 0.4376352507117822
           }
         }
       },
@@ -13577,31 +12716,31 @@
           "score": "1-1",
           "home_goals": 1,
           "away_goals": 1,
-          "probability": 0.10658352833429277
+          "probability": 0.11335783895674682
         },
         {
           "score": "2-1",
           "home_goals": 2,
           "away_goals": 1,
-          "probability": 0.09406405054183646
+          "probability": 0.092785184794034
         },
         {
           "score": "1-0",
           "home_goals": 1,
           "away_goals": 0,
-          "probability": 0.08085188011964792
-        },
-        {
-          "score": "2-0",
-          "home_goals": 2,
-          "away_goals": 0,
-          "probability": 0.07135488435064413
+          "probability": 0.0885860710615909
         },
         {
           "score": "1-2",
           "home_goals": 1,
           "away_goals": 2,
-          "probability": 0.07025222230686491
+          "probability": 0.07252833035122178
+        },
+        {
+          "score": "2-0",
+          "home_goals": 2,
+          "away_goals": 0,
+          "probability": 0.07250910081978
         }
       ],
       "qualification": null,
@@ -13626,7 +12765,7 @@
           "elo": 1645.5304193216348,
           "rank": null,
           "valid_from": null,
-          "valid_to": "2026-12-08",
+          "valid_to": "2026-12-09",
           "source": "uefa_official_results",
           "matches": 20,
           "team_id": "52280"
@@ -13634,24 +12773,24 @@
         "away": {
           "club": "Sabah",
           "country": null,
-          "elo": 1496.080714075251,
+          "elo": 1481.1254299640527,
           "rank": null,
           "valid_from": null,
-          "valid_to": "2026-12-08",
+          "valid_to": "2026-12-09",
           "source": "uefa_official_results",
-          "matches": 19,
+          "matches": 20,
           "team_id": "2609356"
         },
-        "adjusted_elo_difference": 214.4497052463837,
+        "adjusted_elo_difference": 229.40498935758205,
         "basis": "clubelo_with_point_in_time_uefa_fallback"
       },
       "expected_goals_90m": {
-        "home": 2.104330745040164,
-        "away": 0.612335921626503
+        "home": 2.2494339562846277,
+        "away": 0.6005660437153719
       },
       "expected_goals_basis": {
         "method": "official_uefa_recent_totals_bayesian_shrinkage",
-        "expected_total_goals": 2.716666666666667,
+        "expected_total_goals": 2.8499999999999996,
         "team_histories_used": [
           {
             "side": "home",
@@ -13664,8 +12803,8 @@
             "side": "away",
             "team_id": "2609356",
             "matches": 10,
-            "shrunk_total_goals": 3.283333333333333,
-            "raw_average_total_goals": 3.6
+            "shrunk_total_goals": 3.55,
+            "raw_average_total_goals": 4.0
           }
         ],
         "prior_total_goals": 2.65,
@@ -13673,25 +12812,25 @@
         "recent_match_limit": 10
       },
       "probabilities_90m": {
-        "home_win": 0.7215800267252779,
-        "draw": 0.18296079946422567,
-        "away_win": 0.0954591738104966
+        "home_win": 0.7498197110690183,
+        "draw": 0.16669873568742616,
+        "away_win": 0.08348155324355558
       },
       "uncertainty_90m": {
         "method": "recalculate over adjusted Elo difference +/- configured band",
         "elo_points_plus_minus": 75.0,
         "intervals": {
           "home_win": {
-            "low": 0.6179744411806252,
-            "high": 0.7959011159654514
+            "low": 0.6509297181775302,
+            "high": 0.8187470506232952
           },
           "draw": {
-            "low": 0.1492610794370534,
-            "high": 0.21938650843478488
+            "low": 0.1339784142281939,
+            "high": 0.20395106775309987
           },
           "away_win": {
-            "low": 0.054837804597495335,
-            "high": 0.1626390503845898
+            "low": 0.04727453514851078,
+            "high": 0.14511921406936978
           }
         }
       },
@@ -13700,31 +12839,31 @@
           "score": "2-0",
           "home_goals": 2,
           "away_goals": 0,
-          "probability": 0.14634247911613962
+          "probability": 0.1463483128874547
         },
         {
           "score": "1-0",
           "home_goals": 1,
           "away_goals": 0,
-          "probability": 0.1390869562316322
+          "probability": 0.13012012420153654
         },
         {
           "score": "3-0",
           "home_goals": 3,
           "away_goals": 0,
-          "probability": 0.10265099270316354
+          "probability": 0.10973362148466931
         },
         {
           "score": "2-1",
           "home_goals": 2,
           "away_goals": 1,
-          "probability": 0.08961075682268863
+          "probability": 0.08789182727523805
         },
         {
           "score": "1-1",
           "home_goals": 1,
           "away_goals": 1,
-          "probability": 0.08516793953032158
+          "probability": 0.07814572819946962
         }
       ],
       "qualification": null,
@@ -13746,12 +12885,12 @@
         "home": {
           "club": "Barcelona",
           "country": null,
-          "elo": 1607.9065037569255,
+          "elo": 1614.5285584090134,
           "rank": null,
           "valid_from": null,
-          "valid_to": "2026-12-08",
+          "valid_to": "2026-12-09",
           "source": "uefa_official_results",
-          "matches": 17,
+          "matches": 18,
           "team_id": "50080"
         },
         "away": {
@@ -13760,28 +12899,28 @@
           "elo": 1553.400948199154,
           "rank": null,
           "valid_from": null,
-          "valid_to": "2026-12-08",
+          "valid_to": "2026-12-09",
           "source": "uefa_official_results",
           "matches": 5,
           "team_id": "79946"
         },
-        "adjusted_elo_difference": 119.50555555777146,
+        "adjusted_elo_difference": 126.12761020985931,
         "basis": "clubelo_with_point_in_time_uefa_fallback"
       },
       "expected_goals_90m": {
-        "home": 2.6204303706786214,
-        "away": 1.3170696293213786
+        "home": 2.6087002430110613,
+        "away": 1.2621330903222723
       },
       "expected_goals_basis": {
         "method": "official_uefa_recent_totals_bayesian_shrinkage",
-        "expected_total_goals": 3.9375,
+        "expected_total_goals": 3.8708333333333336,
         "team_histories_used": [
           {
             "side": "home",
             "team_id": "50080",
             "matches": 10,
-            "shrunk_total_goals": 3.95,
-            "raw_average_total_goals": 4.6
+            "shrunk_total_goals": 3.816666666666667,
+            "raw_average_total_goals": 4.4
           },
           {
             "side": "away",
@@ -13796,25 +12935,25 @@
         "recent_match_limit": 10
       },
       "probabilities_90m": {
-        "home_win": 0.6534709604756792,
-        "draw": 0.17265918608777533,
-        "away_win": 0.17386985343654537
+        "home_win": 0.6628906422286169,
+        "draw": 0.17148933399272437,
+        "away_win": 0.1656200237786588
       },
       "uncertainty_90m": {
         "method": "recalculate over adjusted Elo difference +/- configured band",
         "elo_points_plus_minus": 75.0,
         "intervals": {
           "home_win": {
-            "low": 0.4951107690534287,
-            "high": 0.7767799671428344
+            "low": 0.507897671410855,
+            "high": 0.7821333498470893
           },
           "draw": {
-            "low": 0.13142968393505536,
-            "high": 0.20311043322895858
+            "low": 0.13034526407417923,
+            "high": 0.20338284137211224
           },
           "away_win": {
-            "low": 0.09179034892211035,
-            "high": 0.30177879771761273
+            "low": 0.0875213860787317,
+            "high": 0.28871948721703294
           }
         }
       },
@@ -13823,31 +12962,31 @@
           "score": "2-1",
           "home_goals": 2,
           "away_goals": 1,
-          "probability": 0.08817182582971143
+          "probability": 0.08951189858144007
         },
         {
           "score": "3-1",
           "home_goals": 3,
           "away_goals": 1,
-          "probability": 0.07701604341412051
-        },
-        {
-          "score": "1-1",
-          "home_goals": 1,
-          "away_goals": 1,
-          "probability": 0.06729568304223042
+          "probability": 0.07783657052726138
         },
         {
           "score": "2-0",
           "home_goals": 2,
           "away_goals": 0,
-          "probability": 0.06694545517319539
+          "probability": 0.07092112493349188
+        },
+        {
+          "score": "1-1",
+          "home_goals": 1,
+          "away_goals": 1,
+          "probability": 0.06862566814355184
         },
         {
           "score": "3-0",
           "home_goals": 3,
           "away_goals": 0,
-          "probability": 0.058475301304915135
+          "probability": 0.06167065194953935
         }
       ],
       "qualification": null,
@@ -13872,7 +13011,7 @@
           "elo": 1541.8512780694628,
           "rank": null,
           "valid_from": null,
-          "valid_to": "2026-12-08",
+          "valid_to": "2026-12-09",
           "source": "uefa_official_results",
           "matches": 21,
           "team_id": "50124"
@@ -13883,7 +13022,7 @@
           "elo": 1552.450567738548,
           "rank": null,
           "valid_from": null,
-          "valid_to": "2026-12-08",
+          "valid_to": "2026-12-09",
           "source": "uefa_official_results",
           "matches": 25,
           "team_id": "52692"
@@ -13995,7 +13134,7 @@
           "elo": 1523.804172584103,
           "rank": null,
           "valid_from": null,
-          "valid_to": "2026-12-08",
+          "valid_to": "2026-12-09",
           "source": "uefa_official_results",
           "matches": 15,
           "team_id": "52758"
@@ -14003,24 +13142,24 @@
         "away": {
           "club": "AEK Athens",
           "country": null,
-          "elo": 1526.9113212283828,
+          "elo": 1524.7401067285598,
           "rank": null,
           "valid_from": null,
-          "valid_to": "2026-12-08",
+          "valid_to": "2026-12-09",
           "source": "uefa_official_results",
-          "matches": 23,
+          "matches": 24,
           "team_id": "50129"
         },
-        "adjusted_elo_difference": 61.89285135572027,
+        "adjusted_elo_difference": 64.06406585554328,
         "basis": "clubelo_with_point_in_time_uefa_fallback"
       },
       "expected_goals_90m": {
-        "home": 1.6762006314686089,
-        "away": 1.1737993685313912
+        "home": 1.7636414518059116,
+        "away": 1.2196918815274218
       },
       "expected_goals_basis": {
         "method": "official_uefa_recent_totals_bayesian_shrinkage",
-        "expected_total_goals": 2.85,
+        "expected_total_goals": 2.9833333333333334,
         "team_histories_used": [
           {
             "side": "home",
@@ -14033,8 +13172,8 @@
             "side": "away",
             "team_id": "50129",
             "matches": 10,
-            "shrunk_total_goals": 2.8833333333333333,
-            "raw_average_total_goals": 3.0
+            "shrunk_total_goals": 3.15,
+            "raw_average_total_goals": 3.4
           }
         ],
         "prior_total_goals": 2.65,
@@ -14042,25 +13181,25 @@
         "recent_match_limit": 10
       },
       "probabilities_90m": {
-        "home_win": 0.4911461689876149,
-        "draw": 0.24150406596139828,
-        "away_win": 0.26734976505098673
+        "home_win": 0.5014749314004274,
+        "draw": 0.23413401327588682,
+        "away_win": 0.2643910553236857
       },
       "uncertainty_90m": {
         "method": "recalculate over adjusted Elo difference +/- configured band",
         "elo_points_plus_minus": 75.0,
         "intervals": {
           "home_win": {
-            "low": 0.3509126298195927,
-            "high": 0.6234294519704647
+            "low": 0.3575704197519027,
+            "high": 0.6359740950448369
           },
           "draw": {
-            "low": 0.21240020109874172,
-            "high": 0.25023374082346245
+            "low": 0.20378790609147907,
+            "high": 0.24374514548802761
           },
           "away_win": {
-            "low": 0.16417034693079335,
-            "high": 0.39924968146366097
+            "low": 0.16023799886368392,
+            "high": 0.39894671568700385
           }
         }
       },
@@ -14069,31 +13208,31 @@
           "score": "1-1",
           "home_goals": 1,
           "away_goals": 1,
-          "probability": 0.11381023308635835
-        },
-        {
-          "score": "1-0",
-          "home_goals": 1,
-          "away_goals": 0,
-          "probability": 0.09695884674802047
+          "probability": 0.10889711606384084
         },
         {
           "score": "2-1",
           "home_goals": 2,
           "away_goals": 1,
-          "probability": 0.09538439228347172
+          "probability": 0.09602773393615456
+        },
+        {
+          "score": "1-0",
+          "home_goals": 1,
+          "away_goals": 0,
+          "probability": 0.08928248003706382
         },
         {
           "score": "2-0",
           "home_goals": 2,
           "away_goals": 0,
-          "probability": 0.08126124007274999
+          "probability": 0.07873114135669979
         },
         {
-          "score": "0-1",
-          "home_goals": 0,
-          "away_goals": 1,
-          "probability": 0.06789773905922175
+          "score": "1-2",
+          "home_goals": 1,
+          "away_goals": 2,
+          "probability": 0.06641046419240804
         }
       ],
       "qualification": null,
@@ -14115,12 +13254,12 @@
         "home": {
           "club": "Roma",
           "country": null,
-          "elo": 1545.289599250614,
+          "elo": 1543.994593082129,
           "rank": null,
           "valid_from": null,
-          "valid_to": "2026-12-08",
+          "valid_to": "2026-12-09",
           "source": "uefa_official_results",
-          "matches": 15,
+          "matches": 16,
           "team_id": "50137"
         },
         "away": {
@@ -14129,28 +13268,28 @@
           "elo": 1474.3454533447118,
           "rank": null,
           "valid_from": null,
-          "valid_to": "2026-12-08",
+          "valid_to": "2026-12-09",
           "source": "uefa_official_results",
           "matches": 17,
           "team_id": "75797"
         },
-        "adjusted_elo_difference": 135.94414590590213,
+        "adjusted_elo_difference": 134.64913973741727,
         "basis": "clubelo_with_point_in_time_uefa_fallback"
       },
       "expected_goals_90m": {
-        "home": 1.9786328099474444,
-        "away": 0.9047005233858889
+        "home": 1.9055359287241342,
+        "away": 0.877797404609199
       },
       "expected_goals_basis": {
         "method": "official_uefa_recent_totals_bayesian_shrinkage",
-        "expected_total_goals": 2.8833333333333333,
+        "expected_total_goals": 2.783333333333333,
         "team_histories_used": [
           {
             "side": "home",
             "team_id": "50137",
             "matches": 10,
-            "shrunk_total_goals": 3.35,
-            "raw_average_total_goals": 3.7
+            "shrunk_total_goals": 3.15,
+            "raw_average_total_goals": 3.4
           },
           {
             "side": "away",
@@ -14165,25 +13304,25 @@
         "recent_match_limit": 10
       },
       "probabilities_90m": {
-        "home_win": 0.624181200915301,
-        "draw": 0.21090637073341945,
-        "away_win": 0.16491242835127956
+        "home_win": 0.6151493150603573,
+        "draw": 0.2174443510628145,
+        "away_win": 0.16740633387682807
       },
       "uncertainty_90m": {
         "method": "recalculate over adjusted Elo difference +/- configured band",
         "elo_points_plus_minus": 75.0,
         "intervals": {
           "home_win": {
-            "low": 0.49093511534963047,
-            "high": 0.7310308506516521
+            "low": 0.4837772613328658,
+            "high": 0.7214136634619217
           },
           "draw": {
-            "low": 0.17357575726739655,
-            "high": 0.24002635818885315
+            "low": 0.1807281228072245,
+            "high": 0.24567780268632108
           },
           "away_win": {
-            "low": 0.09539339208095134,
-            "high": 0.2690385264615165
+            "low": 0.09785821373085396,
+            "high": 0.2705449359808132
           }
         }
       },
@@ -14192,31 +13331,31 @@
           "score": "1-0",
           "home_goals": 1,
           "away_goals": 0,
-          "probability": 0.11070129985138188
+          "probability": 0.11782383191358653
         },
         {
           "score": "2-0",
           "home_goals": 2,
           "away_goals": 0,
-          "probability": 0.10951861199488719
+          "probability": 0.1122587724856462
         },
         {
           "score": "1-1",
           "home_goals": 1,
           "away_goals": 1,
-          "probability": 0.10015152391504341
+          "probability": 0.10342545385485677
         },
         {
           "score": "2-1",
           "home_goals": 2,
           "away_goals": 1,
-          "probability": 0.09908154559227052
+          "probability": 0.09854045913251479
         },
         {
           "score": "3-0",
           "home_goals": 3,
           "away_goals": 0,
-          "probability": 0.0722323729976625
+          "probability": 0.0713043747619557
         }
       ],
       "qualification": null,
@@ -14238,12 +13377,12 @@
         "home": {
           "club": "Club Brugge",
           "country": null,
-          "elo": 1523.7991711887862,
+          "elo": 1513.3872927605214,
           "rank": null,
           "valid_from": null,
-          "valid_to": "2026-12-08",
+          "valid_to": "2026-12-09",
           "source": "uefa_official_results",
-          "matches": 19,
+          "matches": 20,
           "team_id": "50043"
         },
         "away": {
@@ -14252,17 +13391,17 @@
           "elo": 1537.5973445574546,
           "rank": null,
           "valid_from": null,
-          "valid_to": "2026-12-08",
+          "valid_to": "2026-12-09",
           "source": "uefa_official_results",
           "matches": 23,
           "team_id": "59333"
         },
-        "adjusted_elo_difference": 51.20182663133164,
+        "adjusted_elo_difference": 40.78994820306684,
         "basis": "clubelo_with_point_in_time_uefa_fallback"
       },
       "expected_goals_90m": {
-        "home": 1.9773899579296947,
-        "away": 1.4726100420703054
+        "home": 1.9265946441281765,
+        "away": 1.5234053558718237
       },
       "expected_goals_basis": {
         "method": "official_uefa_recent_totals_bayesian_shrinkage",
@@ -14288,25 +13427,25 @@
         "recent_match_limit": 10
       },
       "probabilities_90m": {
-        "home_win": 0.4944124373797786,
-        "draw": 0.21772047653655674,
-        "away_win": 0.28786708608366485
+        "home_win": 0.47266284284023263,
+        "draw": 0.22019124678976376,
+        "away_win": 0.3071459103700036
       },
       "uncertainty_90m": {
         "method": "recalculate over adjusted Elo difference +/- configured band",
         "elo_points_plus_minus": 75.0,
         "intervals": {
           "home_win": {
-            "low": 0.3398460239347782,
-            "high": 0.6417922446453899
+            "low": 0.3196378233806915,
+            "high": 0.622831603138993
           },
           "draw": {
-            "low": 0.18768659337931318,
-            "high": 0.224590841215254
+            "low": 0.1928162383483336,
+            "high": 0.22456625508172104
           },
           "away_win": {
-            "low": 0.170521161975297,
-            "high": 0.43707399161932625
+            "low": 0.18435215851267334,
+            "high": 0.45887968419098135
           }
         }
       },
@@ -14315,31 +13454,31 @@
           "score": "1-1",
           "home_goals": 1,
           "away_goals": 1,
-          "probability": 0.09244162469561121
+          "probability": 0.09317356178557067
         },
         {
           "score": "2-1",
           "home_goals": 2,
           "away_goals": 1,
-          "probability": 0.09139657018390362
+          "probability": 0.08975384255521311
         },
         {
           "score": "1-2",
           "home_goals": 1,
           "away_goals": 2,
-          "probability": 0.0680652324160257
+          "probability": 0.0709705515248963
         },
         {
           "score": "2-2",
           "home_goals": 2,
           "away_goals": 2,
-          "probability": 0.06729575353179996
+          "probability": 0.06836574222934401
         },
         {
           "score": "1-0",
           "home_goals": 1,
           "away_goals": 0,
-          "probability": 0.06277400130020155
+          "probability": 0.06116137207109182
         }
       ],
       "qualification": null,
@@ -14364,7 +13503,7 @@
           "elo": 1472.788148727517,
           "rank": null,
           "valid_from": null,
-          "valid_to": "2026-12-08",
+          "valid_to": "2026-12-09",
           "source": "uefa_official_results",
           "matches": 13,
           "team_id": "50062"
@@ -14375,7 +13514,7 @@
           "elo": 1514.7263397103736,
           "rank": null,
           "valid_from": null,
-          "valid_to": "2026-12-08",
+          "valid_to": "2026-12-09",
           "source": "uefa_official_results",
           "matches": 17,
           "team_id": "50107"
@@ -14484,49 +13623,49 @@
         "home": {
           "club": "Feyenoord",
           "country": null,
-          "elo": 1424.4376125863905,
+          "elo": 1418.467792337276,
           "rank": null,
           "valid_from": null,
-          "valid_to": "2026-12-08",
+          "valid_to": "2026-12-09",
           "source": "uefa_official_results",
-          "matches": 15,
+          "matches": 16,
           "team_id": "52749"
         },
         "away": {
           "club": "Leipzig",
           "country": null,
-          "elo": 1484.2878609028369,
+          "elo": 1486.4774388452417,
           "rank": null,
           "valid_from": null,
-          "valid_to": "2026-12-08",
+          "valid_to": "2026-12-09",
           "source": "uefa_official_results",
-          "matches": 5,
+          "matches": 6,
           "team_id": "2603790"
         },
-        "adjusted_elo_difference": 5.149751683553632,
+        "adjusted_elo_difference": -3.0096465079657264,
         "basis": "clubelo_with_point_in_time_uefa_fallback"
       },
       "expected_goals_90m": {
-        "home": 1.6596553266538283,
-        "away": 1.6111780066795052
+        "home": 1.6409643943493466,
+        "away": 1.669641666256714
       },
       "expected_goals_basis": {
         "method": "official_uefa_recent_totals_bayesian_shrinkage",
-        "expected_total_goals": 3.2708333333333335,
+        "expected_total_goals": 3.3106060606060606,
         "team_histories_used": [
           {
             "side": "home",
             "team_id": "52749",
             "matches": 10,
-            "shrunk_total_goals": 3.216666666666667,
-            "raw_average_total_goals": 3.5
+            "shrunk_total_goals": 3.4166666666666665,
+            "raw_average_total_goals": 3.8
           },
           {
             "side": "away",
             "team_id": "2603790",
-            "matches": 5,
-            "shrunk_total_goals": 3.325,
-            "raw_average_total_goals": 4.0
+            "matches": 6,
+            "shrunk_total_goals": 3.2045454545454546,
+            "raw_average_total_goals": 3.6666666666666665
           }
         ],
         "prior_total_goals": 2.65,
@@ -14534,25 +13673,25 @@
         "recent_match_limit": 10
       },
       "probabilities_90m": {
-        "home_win": 0.39458751366689004,
-        "draw": 0.23133059378368026,
-        "away_win": 0.37408189254942964
+        "home_win": 0.3790622722979842,
+        "draw": 0.22981076308189133,
+        "away_win": 0.3911269646201245
       },
       "uncertainty_90m": {
         "method": "recalculate over adjusted Elo difference +/- configured band",
         "elo_points_plus_minus": 75.0,
         "intervals": {
           "home_win": {
-            "low": 0.2552114786806285,
-            "high": 0.5458452896752048
+            "low": 0.24177706094399776,
+            "high": 0.5314593961138463
           },
           "draw": {
-            "low": 0.2156944373765765,
-            "high": 0.2313850866850793
+            "low": 0.21479495389481773,
+            "high": 0.22981076308189133
           },
           "away_win": {
-            "low": 0.23846027294821864,
-            "high": 0.5254878765240655
+            "low": 0.251621937618147,
+            "high": 0.5434279851611844
           }
         }
       },
@@ -14561,31 +13700,31 @@
           "score": "1-1",
           "home_goals": 1,
           "away_goals": 1,
-          "probability": 0.10154479511084855
-        },
-        {
-          "score": "2-1",
-          "home_goals": 2,
-          "away_goals": 1,
-          "probability": 0.08426468004984572
+          "probability": 0.09998750285264005
         },
         {
           "score": "1-2",
           "home_goals": 1,
           "away_goals": 2,
-          "probability": 0.08180337028768787
+          "probability": 0.08347165043386494
+        },
+        {
+          "score": "2-1",
+          "home_goals": 2,
+          "away_goals": 1,
+          "probability": 0.08203796603054303
         },
         {
           "score": "2-2",
           "home_goals": 2,
           "away_goals": 2,
-          "probability": 0.06788269961809835
+          "probability": 0.06848700314977378
         },
         {
-          "score": "1-0",
-          "home_goals": 1,
-          "away_goals": 0,
-          "probability": 0.06302518696870953
+          "score": "0-1",
+          "home_goals": 0,
+          "away_goals": 1,
+          "probability": 0.060932158672635774
         }
       ],
       "qualification": null,
@@ -14607,31 +13746,31 @@
         "home": {
           "club": "Napoli",
           "country": null,
-          "elo": 1454.4809485730304,
+          "elo": 1464.8928270012952,
           "rank": null,
           "valid_from": null,
-          "valid_to": "2026-12-08",
+          "valid_to": "2026-12-09",
           "source": "uefa_official_results",
-          "matches": 13,
+          "matches": 14,
           "team_id": "50136"
         },
         "away": {
           "club": "Viking",
           "country": null,
-          "elo": 1517.8784047381264,
+          "elo": 1523.8482249872409,
           "rank": null,
           "valid_from": null,
-          "valid_to": "2026-12-08",
+          "valid_to": "2026-12-09",
           "source": "uefa_official_results",
-          "matches": 11,
+          "matches": 12,
           "team_id": "52319"
         },
-        "adjusted_elo_difference": 1.6025438349040542,
+        "adjusted_elo_difference": 6.044602014054362,
         "basis": "clubelo_with_point_in_time_uefa_fallback"
       },
       "expected_goals_90m": {
-        "home": 1.6994694101826937,
-        "away": 1.6838639231506396
+        "home": 1.7210949135247966,
+        "away": 1.6622384198085367
       },
       "expected_goals_basis": {
         "method": "official_uefa_recent_totals_bayesian_shrinkage",
@@ -14641,15 +13780,15 @@
             "side": "home",
             "team_id": "50136",
             "matches": 10,
-            "shrunk_total_goals": 3.0166666666666666,
-            "raw_average_total_goals": 3.2
+            "shrunk_total_goals": 3.216666666666667,
+            "raw_average_total_goals": 3.5
           },
           {
             "side": "away",
             "team_id": "52319",
             "matches": 10,
-            "shrunk_total_goals": 3.75,
-            "raw_average_total_goals": 4.3
+            "shrunk_total_goals": 3.55,
+            "raw_average_total_goals": 4.0
           }
         ],
         "prior_total_goals": 2.65,
@@ -14657,25 +13796,25 @@
         "recent_match_limit": 10
       },
       "probabilities_90m": {
-        "home_win": 0.38972646001281797,
-        "draw": 0.227048012833869,
-        "away_win": 0.38322552715331304
+        "home_win": 0.39877888184941956,
+        "draw": 0.226957826834518,
+        "away_win": 0.3742632913160625
       },
       "uncertainty_90m": {
         "method": "recalculate over adjusted Elo difference +/- configured band",
         "elo_points_plus_minus": 75.0,
         "intervals": {
           "home_win": {
-            "low": 0.24915599883725775,
-            "high": 0.5438168887274423
+            "low": 0.25660837909314327,
+            "high": 0.552688880911129
           },
           "draw": {
-            "low": 0.2123216961404227,
-            "high": 0.227048012833869
+            "low": 0.21067124289677885,
+            "high": 0.2270492078640219
           },
           "away_win": {
-            "low": 0.24386141513213527,
-            "high": 0.5373764935541235
+            "low": 0.2366398761920921,
+            "high": 0.5284010407724945
           }
         }
       },
@@ -14684,31 +13823,31 @@
           "score": "1-1",
           "home_goals": 1,
           "away_goals": 1,
-          "probability": 0.09710886102040137
+          "probability": 0.09708154296355057
         },
         {
           "score": "2-1",
           "home_goals": 2,
           "away_goals": 1,
-          "probability": 0.08251676938092736
+          "probability": 0.08354327489585295
         },
         {
           "score": "1-2",
           "home_goals": 1,
           "away_goals": 2,
-          "probability": 0.08175905384525164
+          "probability": 0.08068633528415341
         },
         {
           "score": "2-2",
           "home_goals": 2,
           "away_goals": 2,
-          "probability": 0.06947350550774248
+          "probability": 0.06943442062425638
         },
         {
           "score": "1-0",
           "home_goals": 1,
           "away_goals": 0,
-          "probability": 0.05767025451718401
+          "probability": 0.05840410244803077
         }
       ],
       "qualification": null,
@@ -14730,49 +13869,49 @@
         "home": {
           "club": "Villarreal",
           "country": null,
-          "elo": 1421.0817064443956,
+          "elo": 1436.036990555594,
           "rank": null,
           "valid_from": null,
-          "valid_to": "2026-12-08",
+          "valid_to": "2026-12-09",
           "source": "uefa_official_results",
-          "matches": 13,
+          "matches": 14,
           "team_id": "70691"
         },
         "away": {
           "club": "Man Utd",
           "country": null,
-          "elo": 1506.6135272466217,
+          "elo": 1504.4239493042169,
           "rank": null,
           "valid_from": null,
-          "valid_to": "2026-12-08",
+          "valid_to": "2026-12-09",
           "source": "uefa_official_results",
-          "matches": 5,
+          "matches": 6,
           "team_id": "52682"
         },
-        "adjusted_elo_difference": -20.531820802226093,
+        "adjusted_elo_difference": -3.386958748622874,
         "basis": "clubelo_with_point_in_time_uefa_fallback"
       },
       "expected_goals_90m": {
-        "home": 1.6016150824427924,
-        "away": 1.8025515842238744
+        "home": 1.7381920869134742,
+        "away": 1.7724139736925866
       },
       "expected_goals_basis": {
         "method": "official_uefa_recent_totals_bayesian_shrinkage",
-        "expected_total_goals": 3.404166666666667,
+        "expected_total_goals": 3.5106060606060607,
         "team_histories_used": [
           {
             "side": "home",
             "team_id": "70691",
             "matches": 10,
-            "shrunk_total_goals": 3.4833333333333334,
-            "raw_average_total_goals": 3.9
+            "shrunk_total_goals": 3.816666666666667,
+            "raw_average_total_goals": 4.4
           },
           {
             "side": "away",
             "team_id": "52682",
-            "matches": 5,
-            "shrunk_total_goals": 3.325,
-            "raw_average_total_goals": 4.0
+            "matches": 6,
+            "shrunk_total_goals": 3.2045454545454546,
+            "raw_average_total_goals": 3.6666666666666665
           }
         ],
         "prior_total_goals": 2.65,
@@ -14780,25 +13919,25 @@
         "recent_match_limit": 10
       },
       "probabilities_90m": {
-        "home_win": 0.3457448900269805,
-        "draw": 0.22515779153045629,
-        "away_win": 0.42909731844256316
+        "home_win": 0.38179232596271595,
+        "draw": 0.22239780214246507,
+        "away_win": 0.395809871894819
       },
       "uncertainty_90m": {
         "method": "recalculate over adjusted Elo difference +/- configured band",
         "elo_points_plus_minus": 75.0,
         "intervals": {
           "home_win": {
-            "low": 0.21391235806003056,
-            "high": 0.49955848408272857
+            "low": 0.24048518923968767,
+            "high": 0.5389788509043201
           },
           "draw": {
-            "low": 0.2039622874516656,
-            "high": 0.2262670619095254
+            "low": 0.20668227469764489,
+            "high": 0.22239780214246507
           },
           "away_win": {
-            "low": 0.28185137188749376,
-            "high": 0.5821253544883038
+            "low": 0.25186416094701614,
+            "high": 0.5528325360626676
           }
         }
       },
@@ -14807,31 +13946,31 @@
           "score": "1-1",
           "home_goals": 1,
           "away_goals": 1,
-          "probability": 0.09594821006659518
+          "probability": 0.09205094347932463
         },
         {
           "score": "1-2",
           "home_goals": 1,
           "away_goals": 2,
-          "probability": 0.08647579902949311
+          "probability": 0.08157618925717072
         },
         {
           "score": "2-1",
           "home_goals": 2,
           "away_goals": 1,
-          "probability": 0.07683605018802411
+          "probability": 0.08000111077434076
         },
         {
           "score": "2-2",
           "home_goals": 2,
           "away_goals": 2,
-          "probability": 0.06925047199596399
+          "probability": 0.07089754332368503
         },
         {
           "score": "0-1",
           "home_goals": 0,
           "away_goals": 1,
-          "probability": 0.059907159415765764
+          "probability": 0.05295786591847881
         }
       ],
       "qualification": null,
@@ -14856,7 +13995,7 @@
           "elo": 1538.7892389295666,
           "rank": null,
           "valid_from": null,
-          "valid_to": "2026-12-08",
+          "valid_to": "2026-12-09",
           "source": "uefa_official_results",
           "matches": 25,
           "team_id": "52707"
@@ -14867,7 +14006,7 @@
           "elo": 1609.0357695175219,
           "rank": null,
           "valid_from": null,
-          "valid_to": "2026-12-08",
+          "valid_to": "2026-12-09",
           "source": "uefa_official_results",
           "matches": 19,
           "team_id": "50051"
@@ -14976,49 +14115,49 @@
         "home": {
           "club": "Slavia Praha",
           "country": null,
-          "elo": 1400.1506266921858,
+          "elo": 1423.8584814758078,
           "rank": null,
           "valid_from": null,
-          "valid_to": "2026-12-08",
+          "valid_to": "2026-12-09",
           "source": "uefa_official_results",
-          "matches": 13,
+          "matches": 14,
           "team_id": "52498"
         },
         "away": {
           "club": "Aston Villa",
           "country": null,
-          "elo": 1628.7257052534587,
+          "elo": 1628.0081018990618,
           "rank": null,
           "valid_from": null,
-          "valid_to": "2026-12-08",
+          "valid_to": "2026-12-09",
           "source": "uefa_official_results",
-          "matches": 20,
+          "matches": 21,
           "team_id": "52683"
         },
-        "adjusted_elo_difference": -163.5750785612729,
+        "adjusted_elo_difference": -139.14962042325396,
         "basis": "clubelo_with_point_in_time_uefa_fallback"
       },
       "expected_goals_90m": {
-        "home": 0.8744570949674043,
-        "away": 2.2422095716992625
+        "home": 0.9965542010302311,
+        "away": 2.2201124656364355
       },
       "expected_goals_basis": {
         "method": "official_uefa_recent_totals_bayesian_shrinkage",
-        "expected_total_goals": 3.1166666666666667,
+        "expected_total_goals": 3.216666666666667,
         "team_histories_used": [
           {
             "side": "home",
             "team_id": "52498",
             "matches": 10,
-            "shrunk_total_goals": 3.0166666666666666,
-            "raw_average_total_goals": 3.2
+            "shrunk_total_goals": 3.35,
+            "raw_average_total_goals": 3.7
           },
           {
             "side": "away",
             "team_id": "52683",
             "matches": 10,
-            "shrunk_total_goals": 3.216666666666667,
-            "raw_average_total_goals": 3.5
+            "shrunk_total_goals": 3.0833333333333335,
+            "raw_average_total_goals": 3.3
           }
         ],
         "prior_total_goals": 2.65,
@@ -15026,25 +14165,25 @@
         "recent_match_limit": 10
       },
       "probabilities_90m": {
-        "home_win": 0.13225611243242874,
-        "draw": 0.1842665727969554,
-        "away_win": 0.683477314770616
+        "home_win": 0.1573814645428419,
+        "draw": 0.19172959570396897,
+        "away_win": 0.6508889397531892
       },
       "uncertainty_90m": {
         "method": "recalculate over adjusted Elo difference +/- configured band",
         "elo_points_plus_minus": 75.0,
         "intervals": {
           "home_win": {
-            "low": 0.07378086644790942,
-            "high": 0.22595448229788598
+            "low": 0.08792902446472076,
+            "high": 0.26472812762829206
           },
           "draw": {
-            "low": 0.14609880341940212,
-            "high": 0.21943149194157746
+            "low": 0.15274098612879802,
+            "high": 0.22341906881356988
           },
           "away_win": {
-            "low": 0.5546140257605368,
-            "high": 0.7801203301326884
+            "low": 0.5118528035581381,
+            "high": 0.7593299894064811
           }
         }
       },
@@ -15053,31 +14192,31 @@
           "score": "0-2",
           "home_goals": 0,
           "away_goals": 2,
-          "probability": 0.11137339838046716
-        },
-        {
-          "score": "0-1",
-          "home_goals": 0,
-          "away_goals": 1,
-          "probability": 0.09934254120239318
+          "probability": 0.09879812540073295
         },
         {
           "score": "1-2",
           "home_goals": 1,
           "away_goals": 2,
-          "probability": 0.09739125840443073
+          "probability": 0.09845768692201201
+        },
+        {
+          "score": "0-1",
+          "home_goals": 0,
+          "away_goals": 1,
+          "probability": 0.08900281128092367
         },
         {
           "score": "1-1",
           "home_goals": 1,
           "away_goals": 1,
-          "probability": 0.08687078998652442
+          "probability": 0.08869612548550533
         },
         {
           "score": "0-3",
           "home_goals": 0,
           "away_goals": 3,
-          "probability": 0.0832408332937862
+          "probability": 0.07311431659455965
         }
       ],
       "qualification": null,
@@ -15102,7 +14241,7 @@
           "elo": 1441.4374491949004,
           "rank": null,
           "valid_from": null,
-          "valid_to": "2026-12-08",
+          "valid_to": "2026-12-09",
           "source": "uefa_official_results",
           "matches": 23,
           "team_id": "52797"
@@ -15113,7 +14252,7 @@
           "elo": 1533.581427733337,
           "rank": null,
           "valid_from": null,
-          "valid_to": "2026-12-08",
+          "valid_to": "2026-12-09",
           "source": "uefa_official_results",
           "matches": 15,
           "team_id": "50138"
@@ -15225,7 +14364,7 @@
           "elo": 1498.5045990591207,
           "rank": null,
           "valid_from": null,
-          "valid_to": "2026-12-08",
+          "valid_to": "2026-12-09",
           "source": "uefa_official_results",
           "matches": 7,
           "team_id": "63405"
@@ -15236,7 +14375,7 @@
           "elo": 1530.6729035544436,
           "rank": null,
           "valid_from": null,
-          "valid_to": "2026-12-08",
+          "valid_to": "2026-12-09",
           "source": "uefa_official_results",
           "matches": 17,
           "team_id": "50064"
@@ -15348,7 +14487,7 @@
           "elo": 1581.228782196862,
           "rank": null,
           "valid_from": null,
-          "valid_to": "2026-12-08",
+          "valid_to": "2026-12-09",
           "source": "uefa_official_results",
           "matches": 25,
           "team_id": "50147"
@@ -15359,7 +14498,7 @@
           "elo": 1592.2985601567532,
           "rank": null,
           "valid_from": null,
-          "valid_to": "2026-12-08",
+          "valid_to": "2026-12-09",
           "source": "uefa_official_results",
           "matches": 23,
           "team_id": "52327"
@@ -15471,7 +14610,7 @@
           "elo": 1574.9753857486105,
           "rank": null,
           "valid_from": null,
-          "valid_to": "2026-12-08",
+          "valid_to": "2026-12-09",
           "source": "uefa_official_results",
           "matches": 15,
           "team_id": "50139"
@@ -15482,7 +14621,7 @@
           "elo": 1511.2591990529986,
           "rank": null,
           "valid_from": null,
-          "valid_to": "2026-12-08",
+          "valid_to": "2026-12-09",
           "source": "uefa_official_results",
           "matches": 5,
           "team_id": "50123"
@@ -15594,7 +14733,7 @@
           "elo": 1502.6382409544767,
           "rank": null,
           "valid_from": null,
-          "valid_to": "2026-12-08",
+          "valid_to": "2026-12-09",
           "source": "uefa_official_results",
           "matches": 5,
           "team_id": "50058"
@@ -15605,7 +14744,7 @@
           "elo": 1432.8277021716324,
           "rank": null,
           "valid_from": null,
-          "valid_to": "2026-12-08",
+          "valid_to": "2026-12-09",
           "source": "uefa_official_results",
           "matches": 17,
           "team_id": "2610304"
@@ -15717,7 +14856,7 @@
           "elo": 1547.340578604626,
           "rank": null,
           "valid_from": null,
-          "valid_to": "2026-12-08",
+          "valid_to": "2026-12-09",
           "source": "uefa_official_results",
           "matches": 19,
           "team_id": "5312"
@@ -15728,7 +14867,7 @@
           "elo": 1564.7709464981126,
           "rank": null,
           "valid_from": null,
-          "valid_to": "2026-12-08",
+          "valid_to": "2026-12-09",
           "source": "uefa_official_results",
           "matches": 17,
           "team_id": "50109"
@@ -15840,7 +14979,7 @@
           "elo": 1470.4640803479235,
           "rank": null,
           "valid_from": null,
-          "valid_to": "2026-12-08",
+          "valid_to": "2026-12-09",
           "source": "uefa_official_results",
           "matches": 13,
           "team_id": "52748"
@@ -15851,7 +14990,7 @@
           "elo": 1581.8362041495825,
           "rank": null,
           "valid_from": null,
-          "valid_to": "2026-12-08",
+          "valid_to": "2026-12-09",
           "source": "uefa_official_results",
           "matches": 17,
           "team_id": "50074"
@@ -15963,7 +15102,7 @@
           "elo": 1528.832589356557,
           "rank": null,
           "valid_from": null,
-          "valid_to": "2026-12-08",
+          "valid_to": "2026-12-09",
           "source": "uefa_official_results",
           "matches": 21,
           "team_id": "64388"
@@ -15974,7 +15113,7 @@
           "elo": 1537.398601945686,
           "rank": null,
           "valid_from": null,
-          "valid_to": "2026-12-08",
+          "valid_to": "2026-12-09",
           "source": "uefa_official_results",
           "matches": 23,
           "team_id": "2600277"
@@ -16086,7 +15225,7 @@
           "elo": 1518.2119564451643,
           "rank": null,
           "valid_from": null,
-          "valid_to": "2026-12-08",
+          "valid_to": "2026-12-09",
           "source": "uefa_official_results",
           "matches": 15,
           "team_id": "64125"
@@ -16097,7 +15236,7 @@
           "elo": 1482.9396372364806,
           "rank": null,
           "valid_from": null,
-          "valid_to": "2026-12-08",
+          "valid_to": "2026-12-09",
           "source": "uefa_official_results",
           "matches": 19,
           "team_id": "50050"
@@ -16209,7 +15348,7 @@
           "elo": 1500.816772583237,
           "rank": null,
           "valid_from": null,
-          "valid_to": "2026-12-08",
+          "valid_to": "2026-12-09",
           "source": "uefa_official_results",
           "matches": 21,
           "team_id": "50164"
@@ -16220,7 +15359,7 @@
           "elo": 1446.5249886845368,
           "rank": null,
           "valid_from": null,
-          "valid_to": "2026-12-08",
+          "valid_to": "2026-12-09",
           "source": "uefa_official_results",
           "matches": 19,
           "team_id": "50111"
@@ -16332,7 +15471,7 @@
           "elo": 1493.1704405072692,
           "rank": null,
           "valid_from": null,
-          "valid_to": "2026-12-08",
+          "valid_to": "2026-12-09",
           "source": "uefa_official_results",
           "matches": 21,
           "team_id": "50030"
@@ -16343,7 +15482,7 @@
           "elo": 1588.5035317040602,
           "rank": null,
           "valid_from": null,
-          "valid_to": "2026-12-08",
+          "valid_to": "2026-12-09",
           "source": "uefa_official_results",
           "matches": 22,
           "team_id": "52916"
@@ -16455,7 +15594,7 @@
           "elo": 1506.8093796438254,
           "rank": null,
           "valid_from": null,
-          "valid_to": "2026-12-08",
+          "valid_to": "2026-12-09",
           "source": "uefa_official_results",
           "matches": 21,
           "team_id": "50033"
@@ -16466,7 +15605,7 @@
           "elo": 1498.7476613824213,
           "rank": null,
           "valid_from": null,
-          "valid_to": "2026-12-08",
+          "valid_to": "2026-12-09",
           "source": "uefa_official_results",
           "matches": 5,
           "team_id": "55031"
@@ -16578,7 +15717,7 @@
           "elo": 1564.6659822700494,
           "rank": null,
           "valid_from": null,
-          "valid_to": "2026-12-08",
+          "valid_to": "2026-12-09",
           "source": "uefa_official_results",
           "matches": 5,
           "team_id": "2601124"
@@ -16589,7 +15728,7 @@
           "elo": 1475.7836730125505,
           "rank": null,
           "valid_from": null,
-          "valid_to": "2026-12-08",
+          "valid_to": "2026-12-09",
           "source": "uefa_official_results",
           "matches": 15,
           "team_id": "59340"
@@ -16701,7 +15840,7 @@
           "elo": 1506.1832468360362,
           "rank": null,
           "valid_from": null,
-          "valid_to": "2026-12-08",
+          "valid_to": "2026-12-09",
           "source": "uefa_official_results",
           "matches": 5,
           "team_id": "53360"
@@ -16712,7 +15851,7 @@
           "elo": 1522.9495983768265,
           "rank": null,
           "valid_from": null,
-          "valid_to": "2026-12-08",
+          "valid_to": "2026-12-09",
           "source": "uefa_official_results",
           "matches": 21,
           "team_id": "50044"
@@ -16824,7 +15963,7 @@
           "elo": 1518.139299047512,
           "rank": null,
           "valid_from": null,
-          "valid_to": "2026-12-08",
+          "valid_to": "2026-12-09",
           "source": "uefa_official_results",
           "matches": 29,
           "team_id": "59030"
@@ -16835,7 +15974,7 @@
           "elo": 1502.2513880482472,
           "rank": null,
           "valid_from": null,
-          "valid_to": "2026-12-08",
+          "valid_to": "2026-12-09",
           "source": "uefa_official_results",
           "matches": 9,
           "team_id": "52330"
@@ -16947,7 +16086,7 @@
           "elo": 1514.0159518932267,
           "rank": null,
           "valid_from": null,
-          "valid_to": "2026-12-08",
+          "valid_to": "2026-12-09",
           "source": "uefa_official_results",
           "matches": 25,
           "team_id": "50077"
@@ -16958,7 +16097,7 @@
           "elo": 1558.8421321212859,
           "rank": null,
           "valid_from": null,
-          "valid_to": "2026-12-08",
+          "valid_to": "2026-12-09",
           "source": "uefa_official_results",
           "matches": 17,
           "team_id": "50157"
@@ -17070,7 +16209,7 @@
           "elo": 1494.27509633934,
           "rank": null,
           "valid_from": null,
-          "valid_to": "2026-12-08",
+          "valid_to": "2026-12-09",
           "source": "uefa_official_results",
           "matches": 19,
           "team_id": "53043"
@@ -17081,7 +16220,7 @@
           "elo": 1458.0158106131046,
           "rank": null,
           "valid_from": null,
-          "valid_to": "2026-12-08",
+          "valid_to": "2026-12-09",
           "source": "uefa_official_results",
           "matches": 7,
           "team_id": "52314"
@@ -17193,7 +16332,7 @@
           "elo": 1512.6834460889615,
           "rank": null,
           "valid_from": null,
-          "valid_to": "2026-12-08",
+          "valid_to": "2026-12-09",
           "source": "uefa_official_results",
           "matches": 5,
           "team_id": "2600431"
@@ -17204,7 +16343,7 @@
           "elo": 1626.7064300646177,
           "rank": null,
           "valid_from": null,
-          "valid_to": "2026-12-08",
+          "valid_to": "2026-12-09",
           "source": "uefa_official_results",
           "matches": 31,
           "team_id": "52298"
@@ -17316,7 +16455,7 @@
           "elo": 1485.3809657416111,
           "rank": null,
           "valid_from": null,
-          "valid_to": "2026-12-08",
+          "valid_to": "2026-12-09",
           "source": "uefa_official_results",
           "matches": 5,
           "team_id": "2603107"
@@ -17327,7 +16466,7 @@
           "elo": 1498.3644558659767,
           "rank": null,
           "valid_from": null,
-          "valid_to": "2026-12-08",
+          "valid_to": "2026-12-09",
           "source": "uefa_official_results",
           "matches": 17,
           "team_id": "2610"
@@ -17439,7 +16578,7 @@
           "elo": 1516.8462839383837,
           "rank": null,
           "valid_from": null,
-          "valid_to": "2026-12-08",
+          "valid_to": "2026-12-09",
           "source": "uefa_official_results",
           "matches": 7,
           "team_id": "52953"
@@ -17450,7 +16589,7 @@
           "elo": 1528.8631686706376,
           "rank": null,
           "valid_from": null,
-          "valid_to": "2026-12-08",
+          "valid_to": "2026-12-09",
           "source": "uefa_official_results",
           "matches": 27,
           "team_id": "64227"
